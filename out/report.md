@@ -1,12 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-11-28T13:10:49Z** in 16.6s across 17 HTTP calls.
+Generated **2026-11-28T21:46:20Z** in 15.7s across 17 HTTP calls.
 
-> **Status:** **1 critical** anomaly open. Data completeness 92.9% (13/14 probes returned data). History depth: 94 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 94 prior runs.
 
 ## Anomalies
 
-- [CRITICAL] **tps** (rule) - TPS 964 is 42% below the trailing median of 1675.
+Nothing outside the configured thresholds or the statistical baseline.
 
 ## Network performance
 
@@ -14,32 +14,32 @@ Generated **2026-11-28T13:10:49Z** in 16.6s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,099 |
-| Epoch progress | 45.60% |
-| Epoch time remaining (est.) | 26h 6m |
-| Absolute slot | 474,964,976 |
-| Block height | 452,977,413 |
-| TPS (all) | 964.12 |
-| TPS (non-vote) | 964.12 |
-| TPS (30-sample mean) | 996.41 |
-| Slot time | 210.50 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 568,747,253,818 |
+| Epoch progress | 79.11% |
+| Epoch time remaining (est.) | 10h 1m |
+| Absolute slot | 475,109,745 |
+| Block height | 453,122,138 |
+| TPS (all) | 1,887.27 |
+| TPS (non-vote) | 1,887.27 |
+| TPS (30-sample mean) | 2,114.28 |
+| Slot time | 216.60 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 568,801,717,650 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 655 |
-| Delinquent | 10 |
-| Delinquent share of stake | 0.03% |
+| Active | 654 |
+| Delinquent | 11 |
+| Delinquent share of stake | 0.05% |
 | Total active stake | 423.55M SOL |
 | Nakamoto coefficient | 18 |
 | Stake in top 10 | 24.94% |
 | Stake in top 20 | 36.10% |
 | Stake in top 50 | 56.39% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 217 |
-| Validators at 100% commission | 63 |
+| Validators at 0% commission | 216 |
+| Validators at 100% commission | 64 |
 
 ### Largest validators by active stake
 
@@ -65,6 +65,7 @@ Generated **2026-11-28T13:10:49Z** in 16.6s across 17 HTTP calls.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
+| `EATpCzQNs8Bz...` | 83.43K | 475,106,057 |
 | `BbCQMWnfxo4e...` | 35.47K | 474,335,999 |
 | `DaRKu4L3qAgX...` | 30.40K | 473,471,999 |
 | `5tfcGyf3NQFc...` | 29.24K | 474,288,935 |
@@ -74,27 +75,26 @@ Generated **2026-11-28T13:10:49Z** in 16.6s across 17 HTTP calls.
 | `omeg2wsojzB7...` | 124.75 | 472,608,648 |
 | `5d9Mdc2Zk8as...` | 46.25 | 472,988,210 |
 | `722RdWmHC5TG...` | 14.42 | 462,239,999 |
-| `Bdy6qjtdL4DG...` | 1.00 | 0 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $70.76 |
-| SOL 24h | -3.09% |
-| SOL 7d | 2.35% |
-| SOL 30d | -29.55% |
-| Market cap | $41.92B |
-| Spot volume 24h | $2.25B |
+| SOL price | $70.12 |
+| SOL 24h | -2.52% |
+| SOL 7d | -0.43% |
+| SOL 30d | -27.06% |
+| Market cap | $41.54B |
+| Spot volume 24h | $1.44B |
 | Circulating supply | 592.43M SOL |
 | Circulating share | 92.81% |
-| DeFi TVL | $4.57B |
-| TVL 24h | -1.23% |
-| TVL 7d | 0.46% |
-| Stablecoin supply | $12.99B |
+| DeFi TVL | $4.55B |
+| TVL 24h | -1.69% |
+| TVL 7d | 0.00% |
+| Stablecoin supply | $12.95B |
 | DEX volume 24h | $1.03B |
 | DEX volume 7d | $9.00B |
-| Chain fees 24h (REV proxy) | $5.58M |
+| Chain fees 24h (REV proxy) | $5.79M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
