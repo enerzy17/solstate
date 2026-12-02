@@ -1,12 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-01T06:58:05Z** in 18.0s across 17 HTTP calls.
+Generated **2026-12-02T05:52:19Z** in 14.9s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 91 prior runs.
+> **Status:** 1 warning-level anomaly. Data completeness 92.9% (13/14 probes returned data). History depth: 89 prior runs.
 
 ## Anomalies
 
-Nothing outside the configured thresholds or the statistical baseline.
+- [WARNING] **dex_protocols_tracked** (statistical) - dex_protocols_tracked is 5.4 robust deviations from its 89-point median of 141, a 5.7% move.
 
 ## Network performance
 
@@ -14,24 +14,24 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,102 |
-| Epoch progress | 2.06% |
-| Epoch time remaining (est.) | 47h 0m |
-| Absolute slot | 476,072,886 |
-| Block height | 454,084,825 |
-| TPS (all) | 1,359.60 |
-| TPS (non-vote) | 1,359.60 |
-| TPS (30-sample mean) | 1,145.82 |
-| Slot time | 215.10 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 569,142,717,762 |
+| Epoch progress | 91.10% |
+| Epoch time remaining (est.) | 4h 16m |
+| Absolute slot | 476,457,555 |
+| Block height | 454,469,120 |
+| TPS (all) | 1,228.78 |
+| TPS (non-vote) | 1,228.78 |
+| TPS (30-sample mean) | 1,014.84 |
+| Slot time | 223.00 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 569,287,297,366 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 648 |
-| Delinquent | 25 |
-| Delinquent share of stake | 0.15% |
+| Active | 643 |
+| Delinquent | 30 |
+| Delinquent share of stake | 0.10% |
 | Total active stake | 423.07M SOL |
 | Nakamoto coefficient | 18 |
 | Stake in top 10 | 24.87% |
@@ -39,7 +39,7 @@ Nothing outside the configured thresholds or the statistical baseline.
 | Stake in top 50 | 56.46% |
 | Median commission | 5.00% |
 | Validators at 0% commission | 213 |
-| Validators at 100% commission | 62 |
+| Validators at 100% commission | 63 |
 
 ### Largest validators by active stake
 
@@ -65,36 +65,36 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `AurseT3W3tk1...` | 371.34K | 476,066,063 |
+| `FGiEdzde7Fco...` | 129.22K | 476,394,437 |
 | `forb5u56Xgvz...` | 93.91K | 475,631,999 |
 | `BbCQMWnfxo4e...` | 35.47K | 474,335,999 |
 | `ssx2rHZNVy6J...` | 34.87K | 475,199,999 |
 | `DaRKu4L3qAgX...` | 30.40K | 476,063,999 |
 | `MicoB9cA9R6j...` | 29.21K | 475,735,457 |
+| `BGAjnivVWqLq...` | 28.77K | 476,181,040 |
 | `PAD9aPiKJGcb...` | 24.57K | 475,213,698 |
 | `GZ4U21pYmFkC...` | 3.09K | 473,903,999 |
 | `ByszyWdqC3rV...` | 2.26K | 473,749,295 |
-| `DzLjgYbBhDN8...` | 2.24K | 326,553,475 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $73.05 |
-| SOL 24h | 1.54% |
-| SOL 7d | 1.84% |
-| SOL 30d | -23.62% |
-| Market cap | $43.29B |
-| Spot volume 24h | $2.55B |
+| SOL price | $72.38 |
+| SOL 24h | -1.42% |
+| SOL 7d | 5.39% |
+| SOL 30d | -23.71% |
+| Market cap | $42.89B |
+| Spot volume 24h | $2.19B |
 | Circulating supply | 592.60M SOL |
 | Circulating share | 92.81% |
-| DeFi TVL | $4.67B |
-| TVL 24h | 1.83% |
-| TVL 7d | 0.80% |
-| Stablecoin supply | $12.69B |
-| DEX volume 24h | $1.08B |
-| DEX volume 7d | $7.30B |
-| Chain fees 24h (REV proxy) | $6.63M |
+| DeFi TVL | $4.65B |
+| TVL 24h | 0.24% |
+| TVL 7d | 2.85% |
+| Stablecoin supply | $12.52B |
+| DEX volume 24h | $1.29B |
+| DEX volume 7d | $7.13B |
+| Chain fees 24h (REV proxy) | $7.06M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -104,10 +104,13 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0645, SIMD-0743, SIMD-0742, SIMD-0579, SIMD-0506, SIMD-0706, SIMD-0701, SIMD-0602, SIMD-0685, SIMD-0529
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0674, SIMD-0741, SIMD-0645, SIMD-0743, SIMD-0742, SIMD-0579, SIMD-0506, SIMD-0706, SIMD-0701
 
 ## Ecosystem news
 
+- [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb)
+- [VoteStateV5: updates to break dependency on SIMD-0674 (#740)](https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105)
+- [SIMD-0741: Remove Transaction V0 (#741)](https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b)
 - [SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)](https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb)
 - [SIMD-0743: Increase TxV1 Account Lock Limit to 128 (#743)](https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489)
 - [SIMD-0742: Increase TxV1 Size Limit to 8192 Bytes (#742)](https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708)
@@ -120,9 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0645, SIMD-
 - [100M CUs Pt2 (#698)](https://github.com/solana-foundation/solana-improvement-documents/commit/e4d2b0e1c035385a65a96b3875e5b92af5df868e)
 - [SIMD-0706: Reject unknown syscalls and `sol_alloc_free_` (#706)](https://github.com/solana-foundation/solana-improvement-documents/commit/44a4406237de1597ce56c1d106161dda950cbc68)
 - [Amend 0529: charge a flat cu first before execution (#707)](https://github.com/solana-foundation/solana-improvement-documents/commit/6cf17cb7138d3fac03f5b637c1fde91a00fb48fc)
-- [Release v5.0.0-alpha.1](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1)
-- [SIMD-0701: Vote Account v5 (#701)](https://github.com/solana-foundation/solana-improvement-documents/commit/ae7b00f3287a614c5aa5d0a7ceb7bad0cdc4e022)
-- [SIMD-0602: Disallow Nonce Account as Program ID (#602)](https://github.com/solana-foundation/solana-improvement-documents/commit/809a97a0b0e0f2190fa5d494bcc5856a06907969)
 
 ## Not collected
 
