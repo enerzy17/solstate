@@ -1,102 +1,102 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-04T06:51:19Z** in 16.4s across 17 HTTP calls.
+Generated **2026-12-04T17:05:02Z** in 16.5s across 17 HTTP calls.
 
-> **Status:** 3 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 85 prior runs.
+> **Status:** 3 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 83 prior runs.
 
 ## Anomalies
 
-- [WARNING] **dex_protocols_tracked** (statistical) - dex_protocols_tracked is 5.4 robust deviations from its 85-point median of 142, a 5.6% move.
-- [WARNING] **dex_volume_change_24h_pct** (statistical) - dex_volume_change_24h_pct is 4.1 robust deviations from its 85-point median of 1.41, a 4310.6% move.
-- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 8.3 robust deviations from its 85-point median of 2.554e+09, a 258.8% move.
+- [WARNING] **dex_protocols_tracked** (statistical) - dex_protocols_tracked is 5.4 robust deviations from its 83-point median of 142, a 5.6% move.
+- [WARNING] **dex_volume_change_24h_pct** (statistical) - dex_volume_change_24h_pct is 7.9 robust deviations from its 83-point median of 1.41, a 8242.6% move.
+- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 4.4 robust deviations from its 83-point median of 2.668e+09, a 148.8% move.
 
 ## Network performance
 
 | Metric | Value |
 | --- | --- |
 | Health | ok |
-| Epoch | 1,104 |
-| Epoch progress | 81.34% |
-| Epoch time remaining (est.) | 8h 57m |
-| Absolute slot | 477,279,404 |
-| Block height | 455,290,106 |
-| TPS (all) | 1,850.18 |
-| TPS (non-vote) | 1,850.18 |
-| TPS (30-sample mean) | 1,595.03 |
-| Slot time | 214.30 ms |
+| Epoch | 1,105 |
+| Epoch progress | 21.10% |
+| Epoch time remaining (est.) | 37h 52m |
+| Absolute slot | 477,451,142 |
+| Block height | 455,461,684 |
+| TPS (all) | 1,758.17 |
+| TPS (non-vote) | 1,758.17 |
+| TPS (30-sample mean) | 2,116.47 |
+| Slot time | 212.80 ms |
 | Block lag vs wall clock | 0s |
-| Lifetime transactions | 569,617,931,731 |
+| Lifetime transactions | 569,681,168,993 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 639 |
-| Delinquent | 34 |
-| Delinquent share of stake | 0.09% |
-| Total active stake | 422.59M SOL |
+| Active | 637 |
+| Delinquent | 36 |
+| Delinquent share of stake | 0.07% |
+| Total active stake | 420.38M SOL |
 | Nakamoto coefficient | 18 |
-| Stake in top 10 | 24.93% |
-| Stake in top 20 | 36.14% |
-| Stake in top 50 | 56.69% |
+| Stake in top 10 | 24.68% |
+| Stake in top 20 | 35.80% |
+| Stake in top 50 | 56.46% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 212 |
-| Validators at 100% commission | 62 |
+| Validators at 0% commission | 211 |
+| Validators at 100% commission | 61 |
 
 ### Largest validators by active stake
 
 | # | Node | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `HEL1USMZKAL2...` | 16.79M | 3.97% | 0.00% |
-| 2 | `Fd7btgySsrju...` | 16.32M | 3.86% | 7.00% |
-| 3 | `DRpbCBMxVnDK...` | 11.61M | 2.75% | 0.00% |
-| 4 | `E1r4Psq84tHf...` | 10.15M | 2.40% | 0.00% |
-| 5 | `7jtWrBuj9k2E...` | 9.94M | 2.35% | 10.00% |
-| 6 | `JUPiTERkf97e...` | 9.62M | 2.28% | 5.00% |
-| 7 | `C8Bey3LKVJHV...` | 9.13M | 2.16% | 7.00% |
-| 8 | `EvnRmnMrd69k...` | 8.08M | 1.91% | 7.00% |
-| 9 | `Awes4Tr6TX8J...` | 6.95M | 1.64% | 0.00% |
-| 10 | `9eGrDohdNTAo...` | 6.75M | 1.60% | 5.00% |
-| 11 | `5pPRHniefFjk...` | 6.29M | 1.49% | 5.00% |
-| 12 | `5Cchr1XGEg7d...` | 5.98M | 1.42% | 10.00% |
-| 13 | `GnC339vkyXRm...` | 4.85M | 1.15% | 7.00% |
-| 14 | `9rkJMARqK6VB...` | 4.71M | 1.12% | 8.00% |
-| 15 | `9jxgosAfHgHz...` | 4.48M | 1.06% | 100.00% |
+| 1 | `HEL1USMZKAL2...` | 16.53M | 3.93% | 0.00% |
+| 2 | `Fd7btgySsrju...` | 15.96M | 3.80% | 7.00% |
+| 3 | `DRpbCBMxVnDK...` | 11.62M | 2.76% | 0.00% |
+| 4 | `E1r4Psq84tHf...` | 10.15M | 2.41% | 0.00% |
+| 5 | `7jtWrBuj9k2E...` | 9.96M | 2.37% | 10.00% |
+| 6 | `C8Bey3LKVJHV...` | 9.12M | 2.17% | 7.00% |
+| 7 | `JUPiTERkf97e...` | 8.88M | 2.11% | 5.00% |
+| 8 | `EvnRmnMrd69k...` | 8.08M | 1.92% | 7.00% |
+| 9 | `Awes4Tr6TX8J...` | 6.95M | 1.65% | 0.00% |
+| 10 | `9eGrDohdNTAo...` | 6.47M | 1.54% | 5.00% |
+| 11 | `5pPRHniefFjk...` | 6.32M | 1.50% | 5.00% |
+| 12 | `5Cchr1XGEg7d...` | 6.02M | 1.43% | 10.00% |
+| 13 | `9rkJMARqK6VB...` | 4.72M | 1.12% | 8.00% |
+| 14 | `9jxgosAfHgHz...` | 4.48M | 1.07% | 100.00% |
+| 15 | `GnC339vkyXRm...` | 4.37M | 1.04% | 7.00% |
 
 ### Largest delinquent validators
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
 | `FGiEdzde7Fco...` | 129.23K | 476,394,437 |
-| `6aZKWEQ4SQtT...` | 88.81K | 0 |
-| `BbCQMWnfxo4e...` | 35.47K | 474,335,999 |
-| `ssx2rHZNVy6J...` | 34.68K | 475,199,999 |
+| `DiFeTctQSaNc...` | 49.39K | 477,449,971 |
+| `ssx2rHZNVy6J...` | 34.59K | 475,199,999 |
 | `2bpfa8JbFfZU...` | 30.08K | 477,082,431 |
-| `PAD9aPiKJGcb...` | 24.47K | 475,213,698 |
+| `PAD9aPiKJGcb...` | 24.44K | 475,213,698 |
 | `5P35CJVKU15R...` | 24.00K | 477,077,995 |
 | `GZ4U21pYmFkC...` | 3.09K | 473,903,999 |
-| `4W3jdXyqhLCj...` | 664.45 | 476,055,053 |
+| `4W3jdXyqhLCj...` | 665.45 | 476,055,053 |
+| `DBzsY3TC3PKr...` | 513.81 | 476,927,999 |
 | `CVgwMrWo9chK...` | 490.77 | 477,001,832 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $67.83 |
-| SOL 24h | 0.11% |
-| SOL 7d | -7.12% |
-| SOL 30d | -26.79% |
-| Market cap | $40.26B |
-| Spot volume 24h | $9.16B |
-| Circulating supply | 592.95M SOL |
+| SOL price | $64.28 |
+| SOL 24h | -6.12% |
+| SOL 7d | -10.78% |
+| SOL 30d | -33.50% |
+| Market cap | $38.12B |
+| Spot volume 24h | $6.64B |
+| Circulating supply | 593.00M SOL |
 | Circulating share | 92.84% |
-| DeFi TVL | $4.40B |
-| TVL 24h | -4.68% |
-| TVL 7d | -4.88% |
-| Stablecoin supply | $11.62B |
-| DEX volume 24h | $1.89B |
-| DEX volume 7d | $7.85B |
-| Chain fees 24h (REV proxy) | $10.56M |
+| DeFi TVL | $4.32B |
+| TVL 24h | -6.52% |
+| TVL 7d | -6.72% |
+| Stablecoin supply | $12.18B |
+| DEX volume 24h | $2.53B |
+| DEX volume 7d | $9.04B |
+| Chain fees 24h (REV proxy) | $10.72M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
