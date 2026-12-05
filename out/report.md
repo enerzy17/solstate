@@ -1,18 +1,16 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-05T01:02:15Z** in 19.2s across 17 HTTP calls.
+Generated **2026-12-05T10:51:31Z** in 16.6s across 17 HTTP calls.
 
-> **Status:** 6 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 83 prior runs.
+> **Status:** 5 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 82 prior runs.
 
 ## Anomalies
 
-- [WARNING] **commission_zero_count** (statistical) - commission_zero_count is 3.7 robust deviations from its 83-point median of 220, a 5.0% move.
-- [WARNING] **dex_protocols_tracked** (statistical) - dex_protocols_tracked is 5.4 robust deviations from its 83-point median of 142, a 5.6% move.
-- [WARNING] **sol_change_24h_pct** (rule) - SOL price moved -18.6% in 24h, beyond the 12% band.
-- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 6.0 robust deviations from its 83-point median of 2.668e+09, a 204.6% move.
-- [WARNING] **tvl_change_24h_pct** (statistical) - tvl_change_24h_pct is 7.5 robust deviations from its 83-point median of -0.77, a 1809.1% move.
-- [WARNING] **tvl_change_30d_pct** (statistical) - tvl_change_30d_pct is 4.4 robust deviations from its 83-point median of -18.85, a 42.6% move.
-- [INFO] **tps** (rule) - TPS 3311 is 98% above the trailing median of 1676.
+- [WARNING] **commission_zero_count** (statistical) - commission_zero_count is 3.7 robust deviations from its 82-point median of 220, a 5.0% move.
+- [WARNING] **sol_change_24h_pct** (rule) - SOL price moved -15.7% in 24h, beyond the 12% band.
+- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 7.6 robust deviations from its 82-point median of 2.625e+09, a 262.6% move.
+- [WARNING] **tvl_change_24h_pct** (statistical) - tvl_change_24h_pct is 5.0 robust deviations from its 82-point median of -0.79, a 1143.0% move.
+- [WARNING] **tvl_change_30d_pct** (statistical) - tvl_change_30d_pct is 4.8 robust deviations from its 82-point median of -18.86, a 46.2% move.
 
 ## Network performance
 
@@ -20,16 +18,16 @@ Generated **2026-12-05T01:02:15Z** in 19.2s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,105 |
-| Epoch progress | 51.97% |
-| Epoch time remaining (est.) | 23h 3m |
-| Absolute slot | 477,584,490 |
-| Block height | 455,594,806 |
-| TPS (all) | 3,310.95 |
-| TPS (non-vote) | 3,310.95 |
-| TPS (30-sample mean) | 3,019.02 |
-| Slot time | 217.40 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 569,763,816,404 |
+| Epoch progress | 90.23% |
+| Epoch time remaining (est.) | 4h 41m |
+| Absolute slot | 477,749,788 |
+| Block height | 455,759,965 |
+| TPS (all) | 2,692.42 |
+| TPS (non-vote) | 2,692.42 |
+| TPS (30-sample mean) | 2,672.24 |
+| Slot time | 212.80 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 569,832,053,373 |
 
 ## Validators
 
@@ -86,21 +84,21 @@ Generated **2026-12-05T01:02:15Z** in 19.2s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $56.29 |
-| SOL 24h | -18.58% |
-| SOL 7d | -21.45% |
-| SOL 30d | -41.19% |
-| Market cap | $33.38B |
-| Spot volume 24h | $8.13B |
+| SOL price | $56.70 |
+| SOL 24h | -15.71% |
+| SOL 7d | -20.14% |
+| SOL 30d | -41.41% |
+| Market cap | $33.61B |
+| Spot volume 24h | $9.52B |
 | Circulating supply | 593.00M SOL |
 | Circulating share | 92.84% |
-| DeFi TVL | $3.94B |
-| TVL 24h | -14.70% |
-| TVL 7d | -14.89% |
-| Stablecoin supply | $12.07B |
-| DEX volume 24h | $2.20B |
-| DEX volume 7d | $8.81B |
-| Chain fees 24h (REV proxy) | $8.87M |
+| DeFi TVL | $4.01B |
+| TVL 24h | -9.82% |
+| TVL 7d | -13.08% |
+| Stablecoin supply | $12.03B |
+| DEX volume 24h | $2.38B |
+| DEX volume 7d | $9.21B |
+| Chain fees 24h (REV proxy) | $8.71M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
