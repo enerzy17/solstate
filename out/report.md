@@ -1,19 +1,14 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-05T20:38:52Z** in 17.5s across 17 HTTP calls.
+Generated **2026-12-06T03:18:15Z** in 17.7s across 17 HTTP calls.
 
-> **Status:** 8 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 82 prior runs.
+> **Status:** 3 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 82 prior runs.
 
 ## Anomalies
 
-- [WARNING] **sol_ath_change_pct** (statistical) - sol_ath_change_pct is 3.6 robust deviations from its 82-point median of -75.16, a 7.4% move.
-- [WARNING] **sol_fdv_usd** (statistical) - sol_fdv_usd is 3.6 robust deviations from its 82-point median of 4.647e+10, a 22.4% move.
-- [WARNING] **sol_market_cap_usd** (statistical) - sol_market_cap_usd is 3.6 robust deviations from its 82-point median of 4.311e+10, a 22.3% move.
-- [WARNING] **sol_price_usd** (statistical) - sol_price_usd is 3.6 robust deviations from its 82-point median of 72.85, a 22.5% move.
-- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 8.0 robust deviations from its 82-point median of 2.625e+09, a 277.7% move.
-- [WARNING] **tvl_change_24h_pct** (statistical) - tvl_change_24h_pct is 6.1 robust deviations from its 82-point median of -0.815, a 1372.4% move.
-- [WARNING] **tvl_change_30d_pct** (statistical) - tvl_change_30d_pct is 5.7 robust deviations from its 82-point median of -18.87, a 55.4% move.
-- [WARNING] **tvl_usd** (statistical) - tvl_usd is 3.7 robust deviations from its 82-point median of 4.693e+09, a 16.7% move.
+- [WARNING] **commission_zero_count** (statistical) - commission_zero_count is 3.7 robust deviations from its 82-point median of 220, a 5.0% move.
+- [WARNING] **sol_volume_24h_usd** (statistical) - sol_volume_24h_usd is 4.8 robust deviations from its 82-point median of 2.625e+09, a 165.5% move.
+- [WARNING] **tvl_usd** (statistical) - tvl_usd is 3.6 robust deviations from its 82-point median of 4.686e+09, a 15.5% move.
 
 ## Network performance
 
@@ -21,16 +16,16 @@ Generated **2026-12-05T20:38:52Z** in 17.5s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,106 |
-| Epoch progress | 28.39% |
-| Epoch time remaining (est.) | 34h 22m |
-| Absolute slot | 477,914,627 |
-| Block height | 455,924,473 |
-| TPS (all) | 2,144.37 |
-| TPS (non-vote) | 2,144.37 |
-| TPS (30-sample mean) | 1,979.62 |
-| Slot time | 207.60 ms |
+| Epoch progress | 54.38% |
+| Epoch time remaining (est.) | 21h 53m |
+| Absolute slot | 478,026,913 |
+| Block height | 456,036,254 |
+| TPS (all) | 1,639.70 |
+| TPS (non-vote) | 1,639.70 |
+| TPS (30-sample mean) | 1,706.63 |
+| Slot time | 212.80 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 569,908,515,720 |
+| Lifetime transactions | 569,952,018,443 |
 
 ## Validators
 
@@ -45,8 +40,8 @@ Generated **2026-12-05T20:38:52Z** in 17.5s across 17 HTTP calls.
 | Stake in top 20 | 35.93% |
 | Stake in top 50 | 56.36% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 210 |
-| Validators at 100% commission | 62 |
+| Validators at 0% commission | 209 |
+| Validators at 100% commission | 63 |
 
 ### Largest validators by active stake
 
@@ -87,21 +82,21 @@ Generated **2026-12-05T20:38:52Z** in 17.5s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $56.44 |
-| SOL 24h | -8.45% |
-| SOL 7d | -19.95% |
-| SOL 30d | -37.27% |
-| Market cap | $33.48B |
-| Spot volume 24h | $9.92B |
+| SOL price | $59.14 |
+| SOL 24h | 4.81% |
+| SOL 7d | -16.04% |
+| SOL 30d | -34.46% |
+| Market cap | $35.07B |
+| Spot volume 24h | $6.97B |
 | Circulating supply | 593.06M SOL |
 | Circulating share | 92.84% |
-| DeFi TVL | $3.91B |
-| TVL 24h | -12.00% |
-| TVL 7d | -15.19% |
-| Stablecoin supply | $11.96B |
-| DEX volume 24h | $2.36B |
-| DEX volume 7d | $10.37B |
-| Chain fees 24h (REV proxy) | $8.63M |
+| DeFi TVL | $3.96B |
+| TVL 24h | -0.20% |
+| TVL 7d | -12.91% |
+| Stablecoin supply | $11.86B |
+| DEX volume 24h | $2.26B |
+| DEX volume 7d | $10.65B |
+| Chain fees 24h (REV proxy) | $7.07M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
