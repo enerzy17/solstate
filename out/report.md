@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-07T03:33:59Z** in 19.3s across 17 HTTP calls.
+Generated **2026-12-07T15:36:14Z** in 21.0s across 17 HTTP calls.
 
 > **Status:** 1 warning-level anomaly. Data completeness 92.9% (13/14 probes returned data). History depth: 81 prior runs.
 
@@ -14,16 +14,16 @@ Generated **2026-12-07T03:33:59Z** in 19.3s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,107 |
-| Epoch progress | 49.10% |
-| Epoch time remaining (est.) | 24h 25m |
-| Absolute slot | 478,436,104 |
-| Block height | 456,445,125 |
-| TPS (all) | 1,484.83 |
-| TPS (non-vote) | 1,484.82 |
-| TPS (30-sample mean) | 1,476.05 |
-| Slot time | 211.30 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 570,100,220,814 |
+| Epoch progress | 96.22% |
+| Epoch time remaining (est.) | 1h 48m |
+| Absolute slot | 478,639,651 |
+| Block height | 456,648,570 |
+| TPS (all) | 2,680.52 |
+| TPS (non-vote) | 2,680.52 |
+| TPS (30-sample mean) | 2,453.60 |
+| Slot time | 212.00 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 570,164,891,597 |
 
 ## Validators
 
@@ -80,21 +80,21 @@ Generated **2026-12-07T03:33:59Z** in 19.3s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $61.28 |
-| SOL 24h | 3.02% |
-| SOL 7d | -14.71% |
-| SOL 30d | -32.16% |
-| Market cap | $36.40B |
-| Spot volume 24h | $4.20B |
+| SOL price | $61.29 |
+| SOL 24h | -0.79% |
+| SOL 7d | -13.38% |
+| SOL 30d | -31.80% |
+| Market cap | $36.39B |
+| Spot volume 24h | $4.14B |
 | Circulating supply | 593.76M SOL |
 | Circulating share | 92.94% |
-| DeFi TVL | $4.12B |
-| TVL 24h | 3.21% |
-| TVL 7d | -10.17% |
-| Stablecoin supply | $12.15B |
-| DEX volume 24h | $1.73B |
-| DEX volume 7d | $11.42B |
-| Chain fees 24h (REV proxy) | $5.91M |
+| DeFi TVL | $4.14B |
+| TVL 24h | 3.82% |
+| TVL 7d | -9.71% |
+| Stablecoin supply | $12.49B |
+| DEX volume 24h | $1.20B |
+| DEX volume 7d | $12.04B |
+| Chain fees 24h (REV proxy) | $5.81M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
