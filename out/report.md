@@ -1,12 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-08T18:41:26Z** in 15.8s across 17 HTTP calls.
+Generated **2026-12-09T04:51:00Z** in 17.3s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 79 prior runs.
+> **Status:** **1 critical** anomaly open. Data completeness 92.9% (13/14 probes returned data). History depth: 78 prior runs.
 
 ## Anomalies
 
-Nothing outside the configured thresholds or the statistical baseline.
+- [CRITICAL] **tps** (rule) - TPS 1028 is 40% below the trailing median of 1720.
 
 ## Network performance
 
@@ -14,24 +14,24 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,109 |
-| Epoch progress | 1.97% |
-| Epoch time remaining (est.) | 47h 3m |
-| Absolute slot | 479,096,525 |
-| Block height | 457,105,200 |
-| TPS (all) | 1,698.12 |
-| TPS (non-vote) | 1,698.12 |
-| TPS (30-sample mean) | 2,343.69 |
-| Slot time | 212.00 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 570,333,433,869 |
+| Epoch progress | 41.61% |
+| Epoch time remaining (est.) | 28h 1m |
+| Absolute slot | 479,267,760 |
+| Block height | 457,276,248 |
+| TPS (all) | 1,027.60 |
+| TPS (non-vote) | 1,027.60 |
+| TPS (30-sample mean) | 1,258.40 |
+| Slot time | 215.80 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 570,396,742,890 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 635 |
-| Delinquent | 39 |
-| Delinquent share of stake | 0.08% |
+| Active | 637 |
+| Delinquent | 37 |
+| Delinquent share of stake | 0.05% |
 | Total active stake | 412.80M SOL |
 | Nakamoto coefficient | 18 |
 | Stake in top 10 | 25.07% |
@@ -65,7 +65,6 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `HnwMGBAw5Pxa...` | 162.40K | 479,095,051 |
 | `FGiEdzde7Fco...` | 129.23K | 476,394,437 |
 | `PAD9aPiKJGcb...` | 24.18K | 475,213,698 |
 | `Mwz8VgAEnPtf...` | 18.75K | 479,039,127 |
@@ -75,26 +74,27 @@ Nothing outside the configured thresholds or the statistical baseline.
 | `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
 | `4W3jdXyqhLCj...` | 663.70 | 476,055,053 |
 | `2Df1aLCRYi3J...` | 537.51 | 478,653,331 |
+| `CVgwMrWo9chK...` | 489.77 | 477,001,832 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $60.92 |
-| SOL 24h | 0.80% |
-| SOL 7d | -16.61% |
-| SOL 30d | -31.60% |
-| Market cap | $36.17B |
-| Spot volume 24h | $3.05B |
+| SOL price | $59.57 |
+| SOL 24h | 0.05% |
+| SOL 7d | -17.72% |
+| SOL 30d | -31.84% |
+| Market cap | $35.37B |
+| Spot volume 24h | $2.54B |
 | Circulating supply | 593.87M SOL |
 | Circulating share | 92.94% |
-| DeFi TVL | $4.12B |
-| TVL 24h | -1.49% |
-| TVL 7d | -12.11% |
-| Stablecoin supply | $13.24B |
-| DEX volume 24h | $1.44B |
-| DEX volume 7d | $12.24B |
-| Chain fees 24h (REV proxy) | $6.40M |
+| DeFi TVL | $4.13B |
+| TVL 24h | 0.46% |
+| TVL 7d | -12.22% |
+| Stablecoin supply | $13.15B |
+| DEX volume 24h | $1.21B |
+| DEX volume 7d | $11.46B |
+| Chain fees 24h (REV proxy) | $5.74M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -108,6 +108,7 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0676, SIMD-
 
 ## Ecosystem news
 
+- [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0)
 - [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2)
 - [SIMD-0676: On-Chain Epoch Stakes (#676)](https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa)
 - [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb)
@@ -122,7 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0676, SIMD-
 - [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0)
 - [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0)
 - [Withdraw SIMD-0506 (#738)](https://github.com/solana-foundation/solana-improvement-documents/commit/1536c3eceda1779de191453246f939e53d8d7c94)
-- [100M CUs Pt2 (#698)](https://github.com/solana-foundation/solana-improvement-documents/commit/e4d2b0e1c035385a65a96b3875e5b92af5df868e)
 
 ## Not collected
 
