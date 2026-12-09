@@ -1,61 +1,61 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-09T04:51:00Z** in 17.3s across 17 HTTP calls.
+Generated **2026-12-09T21:15:12Z** in 20.0s across 17 HTTP calls.
 
-> **Status:** **1 critical** anomaly open. Data completeness 92.9% (13/14 probes returned data). History depth: 78 prior runs.
+> **Status:** 1 warning-level anomaly. Data completeness 92.9% (13/14 probes returned data). History depth: 77 prior runs.
 
 ## Anomalies
 
-- [CRITICAL] **tps** (rule) - TPS 1028 is 40% below the trailing median of 1720.
+- [WARNING] **commission_zero_count** (statistical) - commission_zero_count is 4.4 robust deviations from its 77-point median of 219, a 5.9% move.
 
 ## Network performance
 
 | Metric | Value |
 | --- | --- |
 | Health | ok |
-| Epoch | 1,109 |
-| Epoch progress | 41.61% |
-| Epoch time remaining (est.) | 28h 1m |
-| Absolute slot | 479,267,760 |
-| Block height | 457,276,248 |
-| TPS (all) | 1,027.60 |
-| TPS (non-vote) | 1,027.60 |
-| TPS (30-sample mean) | 1,258.40 |
-| Slot time | 215.80 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 570,396,742,890 |
+| Epoch | 1,110 |
+| Epoch progress | 5.57% |
+| Epoch time remaining (est.) | 45h 19m |
+| Absolute slot | 479,544,044 |
+| Block height | 457,552,086 |
+| TPS (all) | 2,152.82 |
+| TPS (non-vote) | 2,152.82 |
+| TPS (30-sample mean) | 2,487.88 |
+| Slot time | 213.50 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 570,490,190,104 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 637 |
-| Delinquent | 37 |
+| Active | 636 |
+| Delinquent | 39 |
 | Delinquent share of stake | 0.05% |
-| Total active stake | 412.80M SOL |
+| Total active stake | 413.71M SOL |
 | Nakamoto coefficient | 18 |
-| Stake in top 10 | 25.07% |
-| Stake in top 20 | 35.73% |
-| Stake in top 50 | 56.34% |
+| Stake in top 10 | 25.03% |
+| Stake in top 20 | 35.67% |
+| Stake in top 50 | 56.51% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 209 |
-| Validators at 100% commission | 63 |
+| Validators at 0% commission | 206 |
+| Validators at 100% commission | 64 |
 
 ### Largest validators by active stake
 
 | # | Node | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `HEL1USMZKAL2...` | 16.26M | 3.94% | 0.00% |
+| 1 | `HEL1USMZKAL2...` | 16.33M | 3.95% | 0.00% |
 | 2 | `Fd7btgySsrju...` | 16.20M | 3.92% | 7.00% |
-| 3 | `DRpbCBMxVnDK...` | 11.35M | 2.75% | 0.00% |
-| 4 | `7jtWrBuj9k2E...` | 10.22M | 2.48% | 10.00% |
-| 5 | `E1r4Psq84tHf...` | 10.16M | 2.46% | 0.00% |
-| 6 | `C8Bey3LKVJHV...` | 9.02M | 2.19% | 7.00% |
-| 7 | `JUPiTERkf97e...` | 8.89M | 2.15% | 5.00% |
-| 8 | `EvnRmnMrd69k...` | 7.94M | 1.92% | 7.00% |
-| 9 | `Awes4Tr6TX8J...` | 7.03M | 1.70% | 0.00% |
-| 10 | `5pPRHniefFjk...` | 6.42M | 1.56% | 5.00% |
-| 11 | `5Cchr1XGEg7d...` | 6.07M | 1.47% | 10.00% |
+| 3 | `DRpbCBMxVnDK...` | 11.48M | 2.77% | 0.00% |
+| 4 | `7jtWrBuj9k2E...` | 10.20M | 2.46% | 10.00% |
+| 5 | `E1r4Psq84tHf...` | 10.10M | 2.44% | 0.00% |
+| 6 | `C8Bey3LKVJHV...` | 8.93M | 2.16% | 7.00% |
+| 7 | `JUPiTERkf97e...` | 8.90M | 2.15% | 5.00% |
+| 8 | `EvnRmnMrd69k...` | 7.95M | 1.92% | 7.00% |
+| 9 | `Awes4Tr6TX8J...` | 7.01M | 1.69% | 0.00% |
+| 10 | `5pPRHniefFjk...` | 6.44M | 1.56% | 5.00% |
+| 11 | `5Cchr1XGEg7d...` | 6.10M | 1.47% | 10.00% |
 | 12 | `9jxgosAfHgHz...` | 4.48M | 1.08% | 100.00% |
 | 13 | `Fc6NNdS2j3Em...` | 4.43M | 1.07% | 5.00% |
 | 14 | `9rkJMARqK6VB...` | 4.35M | 1.05% | 8.00% |
@@ -65,36 +65,36 @@ Generated **2026-12-09T04:51:00Z** in 17.3s across 17 HTTP calls.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `FGiEdzde7Fco...` | 129.23K | 476,394,437 |
-| `PAD9aPiKJGcb...` | 24.18K | 475,213,698 |
-| `Mwz8VgAEnPtf...` | 18.75K | 479,039,127 |
+| `FGiEdzde7Fco...` | 129.23K | 479,497,721 |
+| `BULKzVM41WAy...` | 37.33K | 479,290,266 |
+| `PAD9aPiKJGcb...` | 24.15K | 475,213,698 |
+| `Mwz8VgAEnPtf...` | 11.50K | 479,039,127 |
 | `ssx2rHZNVy6J...` | 5.19K | 475,199,999 |
 | `GZ4U21pYmFkC...` | 3.04K | 473,903,999 |
 | `nodeEgRVkbYL...` | 1.53K | 477,545,723 |
 | `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
 | `4W3jdXyqhLCj...` | 663.70 | 476,055,053 |
 | `2Df1aLCRYi3J...` | 537.51 | 478,653,331 |
-| `CVgwMrWo9chK...` | 489.77 | 477,001,832 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $59.57 |
-| SOL 24h | 0.05% |
-| SOL 7d | -17.72% |
-| SOL 30d | -31.84% |
-| Market cap | $35.37B |
-| Spot volume 24h | $2.54B |
-| Circulating supply | 593.87M SOL |
+| SOL price | $62.04 |
+| SOL 24h | 3.42% |
+| SOL 7d | -14.34% |
+| SOL 30d | -28.34% |
+| Market cap | $36.85B |
+| Spot volume 24h | $3.32B |
+| Circulating supply | 593.92M SOL |
 | Circulating share | 92.94% |
-| DeFi TVL | $4.13B |
-| TVL 24h | 0.46% |
-| TVL 7d | -12.22% |
-| Stablecoin supply | $13.15B |
-| DEX volume 24h | $1.21B |
-| DEX volume 7d | $11.46B |
-| Chain fees 24h (REV proxy) | $5.74M |
+| DeFi TVL | $4.32B |
+| TVL 24h | 5.10% |
+| TVL 7d | -8.16% |
+| Stablecoin supply | $13.12B |
+| DEX volume 24h | $1.04B |
+| DEX volume 7d | $11.96B |
+| Chain fees 24h (REV proxy) | $5.86M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
