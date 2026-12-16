@@ -1,16 +1,17 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-16T07:00:42Z** in 35.8s across 17 HTTP calls.
+Generated **2026-12-16T18:58:53Z** in 18.8s across 17 HTTP calls.
 
-> **Status:** 5 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 66 prior runs.
+> **Status:** 6 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 64 prior runs.
 
 ## Anomalies
 
-- [WARNING] **sol_ath_change_pct** (statistical) - sol_ath_change_pct is 3.9 robust deviations from its 66-point median of -76.08, a 6.7% move.
-- [WARNING] **sol_fdv_usd** (statistical) - sol_fdv_usd is 3.9 robust deviations from its 66-point median of 4.477e+10, a 21.0% move.
-- [WARNING] **sol_market_cap_usd** (statistical) - sol_market_cap_usd is 3.8 robust deviations from its 66-point median of 4.154e+10, a 20.7% move.
-- [WARNING] **sol_price_usd** (statistical) - sol_price_usd is 3.9 robust deviations from its 66-point median of 70.15, a 21.2% move.
-- [WARNING] **tvl_usd** (statistical) - tvl_usd is 3.9 robust deviations from its 66-point median of 4.566e+09, a 14.8% move.
+- [WARNING] **slot_time_ms** (statistical) - slot_time_ms is 4.2 robust deviations from its 64-point median of 214.7, a 5.4% move.
+- [WARNING] **sol_ath_change_pct** (statistical) - sol_ath_change_pct is 3.9 robust deviations from its 64-point median of -76.11, a 7.2% move.
+- [WARNING] **sol_fdv_usd** (statistical) - sol_fdv_usd is 3.8 robust deviations from its 64-point median of 4.469e+10, a 22.8% move.
+- [WARNING] **sol_market_cap_usd** (statistical) - sol_market_cap_usd is 3.8 robust deviations from its 64-point median of 4.147e+10, a 22.5% move.
+- [WARNING] **sol_price_usd** (statistical) - sol_price_usd is 3.9 robust deviations from its 64-point median of 70.06, a 23.0% move.
+- [WARNING] **tvl_usd** (statistical) - tvl_usd is 3.8 robust deviations from its 64-point median of 4.554e+09, a 16.8% move.
 
 ## Network performance
 
@@ -18,24 +19,24 @@ Generated **2026-12-16T07:00:42Z** in 35.8s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,116 |
-| Epoch progress | 0.56% |
-| Epoch time remaining (est.) | 47h 43m |
-| Absolute slot | 482,114,425 |
-| Block height | 460,116,956 |
-| TPS (all) | 1,044.45 |
-| TPS (non-vote) | 1,044.45 |
-| TPS (30-sample mean) | 1,280.90 |
-| Slot time | 218.20 ms |
+| Epoch progress | 46.38% |
+| Epoch time remaining (est.) | 25h 44m |
+| Absolute slot | 482,312,358 |
+| Block height | 460,314,752 |
+| TPS (all) | 1,795.10 |
+| TPS (non-vote) | 1,795.10 |
+| TPS (30-sample mean) | 2,147.89 |
+| Slot time | 226.40 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 571,418,276,484 |
+| Lifetime transactions | 571,496,242,402 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 635 |
-| Delinquent | 47 |
-| Delinquent share of stake | 0.07% |
+| Active | 636 |
+| Delinquent | 46 |
+| Delinquent share of stake | 0.03% |
 | Total active stake | 415.90M SOL |
 | Nakamoto coefficient | 18 |
 | Stake in top 10 | 24.95% |
@@ -69,7 +70,6 @@ Generated **2026-12-16T07:00:42Z** in 35.8s across 17 HTTP calls.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `5marvipGzf98...` | 159.35K | 481,915,326 |
 | `AWZhUiQjrjtx...` | 88.86K | 481,679,999 |
 | `PAD9aPiKJGcb...` | 22.12K | 475,213,698 |
 | `7pR7t5axFfkg...` | 12.56K | 481,068,629 |
@@ -79,26 +79,27 @@ Generated **2026-12-16T07:00:42Z** in 35.8s across 17 HTTP calls.
 | `GZ4U21pYmFkC...` | 2.47K | 473,903,999 |
 | `nodeEgRVkbYL...` | 1.53K | 477,545,723 |
 | `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
+| `ADSwEkycEaUa...` | 905.03 | 315,605,349 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $55.30 |
-| SOL 24h | 0.94% |
-| SOL 7d | -7.14% |
-| SOL 30d | -22.27% |
-| Market cap | $32.93B |
-| Spot volume 24h | $2.40B |
+| SOL price | $53.93 |
+| SOL 24h | -3.18% |
+| SOL 7d | -12.90% |
+| SOL 30d | -24.23% |
+| Market cap | $32.12B |
+| Spot volume 24h | $2.16B |
 | Circulating supply | 595.60M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $3.89B |
-| TVL 24h | -0.27% |
-| TVL 7d | -6.20% |
-| Stablecoin supply | $12.74B |
-| DEX volume 24h | $996.63M |
-| DEX volume 7d | $6.39B |
-| Chain fees 24h (REV proxy) | $5.78M |
+| DeFi TVL | $3.79B |
+| TVL 24h | -2.87% |
+| TVL 7d | -8.64% |
+| Stablecoin supply | $12.68B |
+| DEX volume 24h | $1.07B |
+| DEX volume 7d | $6.92B |
+| Chain fees 24h (REV proxy) | $5.86M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -112,6 +113,7 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0701, SIMD-
 
 ## Ecosystem news
 
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0)
 - [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614)
 - [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb)
@@ -126,7 +128,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0701, SIMD-
 - [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1)
 - [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2)
 - [SIMD-0579: Keccak-p1600 syscall (#579)](https://github.com/solana-foundation/solana-improvement-documents/commit/7a56bc9241056930caa2312bf0c8790a6799bccf)
-- [Release v4.5.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-beta.0)
 
 ## Not collected
 
