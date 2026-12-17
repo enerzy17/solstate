@@ -1,12 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-17T16:40:10Z** in 17.0s across 17 HTTP calls.
+Generated **2026-12-17T22:12:50Z** in 16.1s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 65 prior runs.
 
 ## Anomalies
 
-- [INFO] **tps** (rule) - TPS 3015 is 84% above the trailing median of 1635.
+Nothing outside the configured thresholds or the statistical baseline.
 
 ## Network performance
 
@@ -14,16 +14,16 @@ Generated **2026-12-17T16:40:10Z** in 17.0s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,117 |
-| Epoch progress | 30.52% |
-| Epoch time remaining (est.) | 33h 21m |
-| Absolute slot | 482,675,845 |
-| Block height | 460,677,784 |
-| TPS (all) | 3,015.42 |
-| TPS (non-vote) | 3,015.42 |
-| TPS (30-sample mean) | 2,576.57 |
-| Slot time | 214.30 ms |
+| Epoch progress | 51.88% |
+| Epoch time remaining (est.) | 23h 5m |
+| Absolute slot | 482,768,139 |
+| Block height | 460,769,972 |
+| TPS (all) | 2,246.47 |
+| TPS (non-vote) | 2,246.47 |
+| TPS (30-sample mean) | 2,338.12 |
+| Slot time | 218.20 ms |
 | Block lag vs wall clock | 0s |
-| Lifetime transactions | 571,636,129,692 |
+| Lifetime transactions | 571,682,200,028 |
 
 ## Validators
 
@@ -38,8 +38,8 @@ Generated **2026-12-17T16:40:10Z** in 17.0s across 17 HTTP calls.
 | Stake in top 20 | 35.81% |
 | Stake in top 50 | 56.29% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 206 |
-| Validators at 100% commission | 63 |
+| Validators at 0% commission | 205 |
+| Validators at 100% commission | 64 |
 
 ### Largest validators by active stake
 
@@ -80,18 +80,18 @@ Generated **2026-12-17T16:40:10Z** in 17.0s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $57.35 |
-| SOL 24h | 7.44% |
-| SOL 7d | -2.87% |
-| SOL 30d | -20.80% |
-| Market cap | $34.15B |
-| Spot volume 24h | $2.22B |
+| SOL price | $57.70 |
+| SOL 24h | 6.54% |
+| SOL 7d | -1.88% |
+| SOL 30d | -21.43% |
+| Market cap | $34.37B |
+| Spot volume 24h | $2.18B |
 | Circulating supply | 595.65M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $3.99B |
-| TVL 24h | 3.38% |
-| TVL 7d | -6.18% |
-| Stablecoin supply | $12.74B |
+| DeFi TVL | $4.00B |
+| TVL 24h | 3.52% |
+| TVL 7d | -6.05% |
+| Stablecoin supply | $12.79B |
 | DEX volume 24h | $1.14B |
 | DEX volume 7d | $6.74B |
 | Chain fees 24h (REV proxy) | $6.02M |
