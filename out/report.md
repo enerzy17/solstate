@@ -1,17 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-16T18:58:53Z** in 18.8s across 17 HTTP calls.
+Generated **2026-12-17T01:27:06Z** in 21.6s across 17 HTTP calls.
 
-> **Status:** 6 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 64 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 64 prior runs.
 
 ## Anomalies
 
-- [WARNING] **slot_time_ms** (statistical) - slot_time_ms is 4.2 robust deviations from its 64-point median of 214.7, a 5.4% move.
-- [WARNING] **sol_ath_change_pct** (statistical) - sol_ath_change_pct is 3.9 robust deviations from its 64-point median of -76.11, a 7.2% move.
-- [WARNING] **sol_fdv_usd** (statistical) - sol_fdv_usd is 3.8 robust deviations from its 64-point median of 4.469e+10, a 22.8% move.
-- [WARNING] **sol_market_cap_usd** (statistical) - sol_market_cap_usd is 3.8 robust deviations from its 64-point median of 4.147e+10, a 22.5% move.
-- [WARNING] **sol_price_usd** (statistical) - sol_price_usd is 3.9 robust deviations from its 64-point median of 70.06, a 23.0% move.
-- [WARNING] **tvl_usd** (statistical) - tvl_usd is 3.8 robust deviations from its 64-point median of 4.554e+09, a 16.8% move.
+Nothing outside the configured thresholds or the statistical baseline.
 
 ## Network performance
 
@@ -19,16 +14,16 @@ Generated **2026-12-16T18:58:53Z** in 18.8s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,116 |
-| Epoch progress | 46.38% |
-| Epoch time remaining (est.) | 25h 44m |
-| Absolute slot | 482,312,358 |
-| Block height | 460,314,752 |
-| TPS (all) | 1,795.10 |
-| TPS (non-vote) | 1,795.10 |
-| TPS (30-sample mean) | 2,147.89 |
-| Slot time | 226.40 ms |
+| Epoch progress | 71.38% |
+| Epoch time remaining (est.) | 13h 44m |
+| Absolute slot | 482,420,379 |
+| Block height | 460,422,479 |
+| TPS (all) | 1,915.18 |
+| TPS (non-vote) | 1,915.18 |
+| TPS (30-sample mean) | 1,972.02 |
+| Slot time | 214.30 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 571,496,242,402 |
+| Lifetime transactions | 571,544,080,115 |
 
 ## Validators
 
@@ -43,8 +38,8 @@ Generated **2026-12-16T18:58:53Z** in 18.8s across 17 HTTP calls.
 | Stake in top 20 | 35.58% |
 | Stake in top 50 | 56.39% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 204 |
-| Validators at 100% commission | 63 |
+| Validators at 0% commission | 203 |
+| Validators at 100% commission | 64 |
 
 ### Largest validators by active stake
 
@@ -85,21 +80,21 @@ Generated **2026-12-16T18:58:53Z** in 18.8s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $53.93 |
-| SOL 24h | -3.18% |
-| SOL 7d | -12.90% |
-| SOL 30d | -24.23% |
-| Market cap | $32.12B |
-| Spot volume 24h | $2.16B |
+| SOL price | $54.50 |
+| SOL 24h | -1.01% |
+| SOL 7d | -11.29% |
+| SOL 30d | -23.72% |
+| Market cap | $32.46B |
+| Spot volume 24h | $2.09B |
 | Circulating supply | 595.60M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $3.79B |
-| TVL 24h | -2.87% |
-| TVL 7d | -8.64% |
-| Stablecoin supply | $12.68B |
-| DEX volume 24h | $1.07B |
-| DEX volume 7d | $6.92B |
-| Chain fees 24h (REV proxy) | $5.86M |
+| DeFi TVL | $3.82B |
+| TVL 24h | -0.00% |
+| TVL 7d | -10.34% |
+| Stablecoin supply | $12.71B |
+| DEX volume 24h | $1.08B |
+| DEX volume 7d | $6.05B |
+| Chain fees 24h (REV proxy) | $5.97M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
