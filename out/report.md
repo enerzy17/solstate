@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-18T08:25:12Z** in 15.4s across 17 HTTP calls.
+Generated **2026-12-18T16:20:50Z** in 18.1s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 66 prior runs.
 
@@ -13,50 +13,50 @@ Nothing outside the configured thresholds or the statistical baseline.
 | Metric | Value |
 | --- | --- |
 | Health | ok |
-| Epoch | 1,117 |
-| Epoch progress | 90.95% |
-| Epoch time remaining (est.) | 4h 20m |
-| Absolute slot | 482,936,888 |
-| Block height | 460,938,701 |
-| TPS (all) | 1,199.58 |
-| TPS (non-vote) | 1,199.58 |
-| TPS (30-sample mean) | 1,376.66 |
-| Slot time | 220.60 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 571,744,207,535 |
+| Epoch | 1,118 |
+| Epoch progress | 21.34% |
+| Epoch time remaining (est.) | 37h 45m |
+| Absolute slot | 483,068,180 |
+| Block height | 461,069,925 |
+| TPS (all) | 1,941.50 |
+| TPS (non-vote) | 1,941.50 |
+| TPS (30-sample mean) | 2,056.53 |
+| Slot time | 219.00 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 571,788,383,435 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 638 |
+| Active | 639 |
 | Delinquent | 45 |
-| Delinquent share of stake | 0.01% |
-| Total active stake | 413.13M SOL |
+| Delinquent share of stake | 0.03% |
+| Total active stake | 413.00M SOL |
 | Nakamoto coefficient | 18 |
-| Stake in top 10 | 25.14% |
-| Stake in top 20 | 35.81% |
-| Stake in top 50 | 56.29% |
+| Stake in top 10 | 25.15% |
+| Stake in top 20 | 35.82% |
+| Stake in top 50 | 56.28% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 205 |
+| Validators at 0% commission | 207 |
 | Validators at 100% commission | 63 |
 
 ### Largest validators by active stake
 
 | # | Node | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `AgasPtDaFpC1...` | 16.52M | 4.00% | 7.00% |
-| 2 | `HEL1USMZKAL2...` | 16.38M | 3.96% | 0.00% |
-| 3 | `DRpbCBMxVnDK...` | 11.06M | 2.68% | 0.00% |
-| 4 | `7jtWrBuj9k2E...` | 10.37M | 2.51% | 10.00% |
+| 1 | `AgasPtDaFpC1...` | 16.55M | 4.01% | 7.00% |
+| 2 | `HEL1USMZKAL2...` | 16.30M | 3.95% | 0.00% |
+| 3 | `DRpbCBMxVnDK...` | 11.05M | 2.67% | 0.00% |
+| 4 | `7jtWrBuj9k2E...` | 10.32M | 2.50% | 10.00% |
 | 5 | `E1r4Psq84tHf...` | 9.98M | 2.42% | 0.00% |
-| 6 | `E8fRwe9kbkZL...` | 9.15M | 2.22% | 7.00% |
-| 7 | `JUPiTERkf97e...` | 8.91M | 2.16% | 5.00% |
-| 8 | `EvnRmnMrd69k...` | 8.07M | 1.95% | 7.00% |
+| 6 | `E8fRwe9kbkZL...` | 9.22M | 2.23% | 7.00% |
+| 7 | `JUPiTERkf97e...` | 8.92M | 2.16% | 5.00% |
+| 8 | `EvnRmnMrd69k...` | 8.08M | 1.96% | 7.00% |
 | 9 | `Awes4Tr6TX8J...` | 6.93M | 1.68% | 0.00% |
-| 10 | `5pPRHniefFjk...` | 6.50M | 1.57% | 5.00% |
-| 11 | `5Cchr1XGEg7d...` | 6.18M | 1.50% | 10.00% |
-| 12 | `Fc6NNdS2j3Em...` | 4.62M | 1.12% | 5.00% |
+| 10 | `5pPRHniefFjk...` | 6.52M | 1.58% | 5.00% |
+| 11 | `5Cchr1XGEg7d...` | 6.21M | 1.50% | 10.00% |
+| 12 | `Fc6NNdS2j3Em...` | 4.56M | 1.10% | 5.00% |
 | 13 | `9jxgosAfHgHz...` | 4.48M | 1.08% | 100.00% |
 | 14 | `9rkJMARqK6VB...` | 4.37M | 1.06% | 8.00% |
 | 15 | `GnC339vkyXRm...` | 4.22M | 1.02% | 7.00% |
@@ -65,36 +65,36 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `PAD9aPiKJGcb...` | 22.12K | 475,213,698 |
+| `6nDYXxGje2Qs...` | 85.64K | 483,067,922 |
+| `PAD9aPiKJGcb...` | 22.07K | 475,213,698 |
 | `7pR7t5axFfkg...` | 12.56K | 481,068,629 |
-| `Mwz8VgAEnPtf...` | 3.28K | 479,039,127 |
+| `Mwz8VgAEnPtf...` | 3.27K | 479,039,127 |
 | `GZ4U21pYmFkC...` | 2.47K | 473,903,999 |
-| `7Nn8qBJey7vX...` | 2.33K | 480,383,999 |
+| `7Nn8qBJey7vX...` | 1.91K | 480,383,999 |
 | `nodeEgRVkbYL...` | 1.53K | 477,545,723 |
 | `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
 | `ADSwEkycEaUa...` | 905.03 | 315,605,349 |
 | `4W3jdXyqhLCj...` | 663.70 | 476,055,053 |
-| `2Df1aLCRYi3J...` | 525.52 | 478,653,331 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $55.43 |
-| SOL 24h | -1.48% |
-| SOL 7d | -2.19% |
-| SOL 30d | -26.23% |
-| Market cap | $33.01B |
-| Spot volume 24h | $2.37B |
-| Circulating supply | 595.65M SOL |
+| SOL price | $56.23 |
+| SOL 24h | -1.80% |
+| SOL 7d | -1.11% |
+| SOL 30d | -23.43% |
+| Market cap | $33.50B |
+| Spot volume 24h | $2.52B |
+| Circulating supply | 595.71M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $3.88B |
-| TVL 24h | 0.86% |
-| TVL 7d | -3.58% |
-| Stablecoin supply | $12.81B |
-| DEX volume 24h | $1.08B |
-| DEX volume 7d | $6.16B |
-| Chain fees 24h (REV proxy) | $6.22M |
+| DeFi TVL | $3.86B |
+| TVL 24h | 0.35% |
+| TVL 7d | -4.07% |
+| Stablecoin supply | $12.91B |
+| DEX volume 24h | $1.07B |
+| DEX volume 7d | $6.77B |
+| Chain fees 24h (REV proxy) | $6.13M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -104,10 +104,11 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0759, SIMD-0701, SIMD-0676, SIMD-0511, SIMD-0674, SIMD-0741, SIMD-0645, SIMD-0743, SIMD-0742, SIMD-0579, SIMD-0506
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0759, SIMD-0701, SIMD-0676, SIMD-0511, SIMD-0674, SIMD-0741, SIMD-0645, SIMD-0743, SIMD-0742, SIMD-0579
 
 ## Ecosystem news
 
+- [amend 558: support multiple leaders (#767)](https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be)
 - [SIMD-0759: Typed Transaction Signers (#759)](https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7)
 - [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0)
@@ -122,7 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0759, SIMD-
 - [SIMD-0743: Increase TxV1 Account Lock Limit to 128 (#743)](https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489)
 - [SIMD-0742: Increase TxV1 Size Limit to 8192 Bytes (#742)](https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708)
 - [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1)
-- [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2)
 
 ## Not collected
 
