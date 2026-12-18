@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-18T01:31:33Z** in 18.3s across 17 HTTP calls.
+Generated **2026-12-18T08:25:12Z** in 15.4s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 66 prior runs.
 
@@ -14,23 +14,23 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,117 |
-| Epoch progress | 64.55% |
-| Epoch time remaining (est.) | 17h 0m |
-| Absolute slot | 482,822,862 |
-| Block height | 460,824,683 |
-| TPS (all) | 1,803.90 |
-| TPS (non-vote) | 1,803.90 |
-| TPS (30-sample mean) | 1,754.67 |
-| Slot time | 222.20 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 571,707,616,632 |
+| Epoch progress | 90.95% |
+| Epoch time remaining (est.) | 4h 20m |
+| Absolute slot | 482,936,888 |
+| Block height | 460,938,701 |
+| TPS (all) | 1,199.58 |
+| TPS (non-vote) | 1,199.58 |
+| TPS (30-sample mean) | 1,376.66 |
+| Slot time | 220.60 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 571,744,207,535 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 639 |
-| Delinquent | 44 |
+| Active | 638 |
+| Delinquent | 45 |
 | Delinquent share of stake | 0.01% |
 | Total active stake | 413.13M SOL |
 | Nakamoto coefficient | 18 |
@@ -39,7 +39,7 @@ Nothing outside the configured thresholds or the statistical baseline.
 | Stake in top 50 | 56.29% |
 | Median commission | 5.00% |
 | Validators at 0% commission | 205 |
-| Validators at 100% commission | 64 |
+| Validators at 100% commission | 63 |
 
 ### Largest validators by active stake
 
@@ -80,21 +80,21 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $56.28 |
-| SOL 24h | 3.11% |
-| SOL 7d | -3.99% |
-| SOL 30d | -24.86% |
-| Market cap | $33.53B |
-| Spot volume 24h | $2.25B |
+| SOL price | $55.43 |
+| SOL 24h | -1.48% |
+| SOL 7d | -2.19% |
+| SOL 30d | -26.23% |
+| Market cap | $33.01B |
+| Spot volume 24h | $2.37B |
 | Circulating supply | 595.65M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $3.94B |
-| TVL 24h | 0.00% |
-| TVL 7d | -2.29% |
-| Stablecoin supply | $12.75B |
+| DeFi TVL | $3.88B |
+| TVL 24h | 0.86% |
+| TVL 7d | -3.58% |
+| Stablecoin supply | $12.81B |
 | DEX volume 24h | $1.08B |
 | DEX volume 7d | $6.16B |
-| Chain fees 24h (REV proxy) | $6.29M |
+| Chain fees 24h (REV proxy) | $6.22M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
