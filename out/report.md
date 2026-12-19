@@ -1,8 +1,8 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-19T18:37:18Z** in 19.7s across 17 HTTP calls.
+Generated **2026-12-19T23:08:40Z** in 20.1s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 68 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 69 prior runs.
 
 ## Anomalies
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,119 |
-| Epoch progress | 22.28% |
-| Epoch time remaining (est.) | 37h 18m |
-| Absolute slot | 483,504,270 |
-| Block height | 461,505,945 |
-| TPS (all) | 1,539.52 |
-| TPS (non-vote) | 1,539.52 |
-| TPS (30-sample mean) | 1,704.35 |
+| Epoch progress | 39.70% |
+| Epoch time remaining (est.) | 28h 56m |
+| Absolute slot | 483,579,492 |
+| Block height | 461,581,149 |
+| TPS (all) | 2,120.60 |
+| TPS (non-vote) | 2,120.60 |
+| TPS (30-sample mean) | 1,860.57 |
 | Slot time | 215.80 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 571,940,290,216 |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 571,968,427,905 |
 
 ## Validators
 
@@ -80,18 +80,18 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $59.62 |
-| SOL 24h | 3.36% |
-| SOL 7d | 3.20% |
-| SOL 30d | -19.19% |
-| Market cap | $35.52B |
-| Spot volume 24h | $2.85B |
+| SOL price | $60.21 |
+| SOL 24h | 4.56% |
+| SOL 7d | 4.46% |
+| SOL 30d | -17.73% |
+| Market cap | $35.87B |
+| Spot volume 24h | $2.51B |
 | Circulating supply | 595.76M SOL |
 | Circulating share | 93.15% |
-| DeFi TVL | $4.07B |
-| TVL 24h | 4.14% |
-| TVL 7d | 1.80% |
-| Stablecoin supply | $12.63B |
+| DeFi TVL | $4.06B |
+| TVL 24h | 4.00% |
+| TVL 7d | 1.66% |
+| Stablecoin supply | $12.62B |
 | DEX volume 24h | $1.01B |
 | DEX volume 7d | $6.67B |
 | Chain fees 24h (REV proxy) | $6.47M |
