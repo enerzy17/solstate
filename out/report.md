@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-20T18:33:15Z** in 15.9s across 17 HTTP calls.
+Generated **2026-12-20T23:39:13Z** in 17.1s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 70 prior runs.
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,120 |
-| Epoch progress | 14.49% |
-| Epoch time remaining (est.) | 41h 2m |
-| Absolute slot | 483,902,592 |
-| Block height | 461,904,185 |
-| TPS (all) | 1,743.03 |
-| TPS (non-vote) | 1,743.03 |
-| TPS (30-sample mean) | 1,575.96 |
-| Slot time | 219.80 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 572,059,827,460 |
+| Epoch progress | 34.12% |
+| Epoch time remaining (est.) | 31h 37m |
+| Absolute slot | 483,987,420 |
+| Block height | 461,988,989 |
+| TPS (all) | 1,603.78 |
+| TPS (non-vote) | 1,603.78 |
+| TPS (30-sample mean) | 1,659.38 |
+| Slot time | 217.40 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 572,090,731,969 |
 
 ## Validators
 
@@ -80,18 +80,18 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $60.01 |
-| SOL 24h | 0.75% |
-| SOL 7d | 3.75% |
-| SOL 30d | -13.26% |
-| Market cap | $35.76B |
-| Spot volume 24h | $1.75B |
+| SOL price | $59.28 |
+| SOL 24h | -1.75% |
+| SOL 7d | 2.87% |
+| SOL 30d | -14.36% |
+| Market cap | $35.33B |
+| Spot volume 24h | $1.83B |
 | Circulating supply | 595.91M SOL |
 | Circulating share | 93.17% |
-| DeFi TVL | $4.06B |
-| TVL 24h | 0.78% |
-| TVL 7d | 1.38% |
-| Stablecoin supply | $12.45B |
+| DeFi TVL | $4.03B |
+| TVL 24h | 0.06% |
+| TVL 7d | 0.66% |
+| Stablecoin supply | $12.47B |
 | DEX volume 24h | $855.19M |
 | DEX volume 7d | $6.83B |
 | Chain fees 24h (REV proxy) | $5.14M |
@@ -104,10 +104,11 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0759, SIMD-0701, SIMD-0676, SIMD-0511, SIMD-0674, SIMD-0741, SIMD-0645, SIMD-0743, SIMD-0742, SIMD-0579
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511, SIMD-0674, SIMD-0741, SIMD-0645, SIMD-0743, SIMD-0742
 
 ## Ecosystem news
 
+- [Amend SIMD-0676 to omit historical vote and root slots (#768)](https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567)
 - [amend 558: support multiple leaders (#767)](https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be)
 - [SIMD-0759: Typed Transaction Signers (#759)](https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7)
 - [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
@@ -122,7 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0759, SIMD-
 - [SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)](https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb)
 - [SIMD-0743: Increase TxV1 Account Lock Limit to 128 (#743)](https://github.com/solana-foundation/solana-improvement-documents/commit/22864419d5cd57ba9bea0a004cc0aeda91cec489)
 - [SIMD-0742: Increase TxV1 Size Limit to 8192 Bytes (#742)](https://github.com/solana-foundation/solana-improvement-documents/commit/40a236e2d6027d4ed2d9eadb44db47303671b708)
-- [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1)
 
 ## Not collected
 
