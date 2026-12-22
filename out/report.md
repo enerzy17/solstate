@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-22T15:56:20Z** in 17.4s across 17 HTTP calls.
+Generated **2026-12-22T21:31:47Z** in 19.9s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 70 prior runs.
 
@@ -13,66 +13,66 @@ Nothing outside the configured thresholds or the statistical baseline.
 | Metric | Value |
 | --- | --- |
 | Health | ok |
-| Epoch | 1,121 |
-| Epoch progress | 89.21% |
-| Epoch time remaining (est.) | 5h 10m |
-| Absolute slot | 484,657,383 |
-| Block height | 462,658,710 |
-| TPS (all) | 2,275.18 |
-| TPS (non-vote) | 2,275.18 |
-| TPS (30-sample mean) | 2,317.51 |
-| Slot time | 215.10 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 572,326,649,365 |
+| Epoch | 1,122 |
+| Epoch progress | 10.66% |
+| Epoch time remaining (est.) | 42h 52m |
+| Absolute slot | 484,750,069 |
+| Block height | 462,751,382 |
+| TPS (all) | 2,609.75 |
+| TPS (non-vote) | 2,609.75 |
+| TPS (30-sample mean) | 2,590.96 |
+| Slot time | 216.60 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 572,374,774,014 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
 | Active | 641 |
-| Delinquent | 47 |
-| Delinquent share of stake | 0.04% |
-| Total active stake | 413.63M SOL |
+| Delinquent | 49 |
+| Delinquent share of stake | 0.03% |
+| Total active stake | 416.28M SOL |
 | Nakamoto coefficient | 18 |
-| Stake in top 10 | 25.21% |
-| Stake in top 20 | 35.84% |
-| Stake in top 50 | 56.28% |
+| Stake in top 10 | 25.03% |
+| Stake in top 20 | 35.98% |
+| Stake in top 50 | 56.42% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 205 |
-| Validators at 100% commission | 66 |
+| Validators at 0% commission | 207 |
+| Validators at 100% commission | 63 |
 
 ### Largest validators by active stake
 
 | # | Node | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `AgasPtDaFpC1...` | 16.71M | 4.04% | 7.00% |
-| 2 | `HEL1USMZKAL2...` | 16.29M | 3.94% | 0.00% |
-| 3 | `DRpbCBMxVnDK...` | 11.07M | 2.68% | 0.00% |
-| 4 | `7jtWrBuj9k2E...` | 10.43M | 2.52% | 10.00% |
-| 5 | `E1r4Psq84tHf...` | 9.99M | 2.41% | 0.00% |
-| 6 | `E8fRwe9kbkZL...` | 9.24M | 2.23% | 7.00% |
-| 7 | `JUPiTERkf97e...` | 8.93M | 2.16% | 5.00% |
-| 8 | `EvnRmnMrd69k...` | 8.10M | 1.96% | 7.00% |
-| 9 | `Awes4Tr6TX8J...` | 6.94M | 1.68% | 0.00% |
-| 10 | `5pPRHniefFjk...` | 6.56M | 1.59% | 5.00% |
-| 11 | `5Cchr1XGEg7d...` | 6.24M | 1.51% | 10.00% |
-| 12 | `Fc6NNdS2j3Em...` | 4.61M | 1.12% | 5.00% |
-| 13 | `9jxgosAfHgHz...` | 4.48M | 1.08% | 100.00% |
-| 14 | `9rkJMARqK6VB...` | 4.37M | 1.06% | 8.00% |
-| 15 | `GnC339vkyXRm...` | 4.22M | 1.02% | 7.00% |
+| 1 | `AgasPtDaFpC1...` | 16.72M | 4.02% | 7.00% |
+| 2 | `HEL1USMZKAL2...` | 16.30M | 3.92% | 0.00% |
+| 3 | `DRpbCBMxVnDK...` | 11.07M | 2.66% | 0.00% |
+| 4 | `7jtWrBuj9k2E...` | 10.44M | 2.51% | 10.00% |
+| 5 | `E1r4Psq84tHf...` | 9.88M | 2.37% | 0.00% |
+| 6 | `E8fRwe9kbkZL...` | 9.26M | 2.22% | 7.00% |
+| 7 | `JUPiTERkf97e...` | 8.92M | 2.14% | 5.00% |
+| 8 | `EvnRmnMrd69k...` | 8.11M | 1.95% | 7.00% |
+| 9 | `Awes4Tr6TX8J...` | 6.94M | 1.67% | 0.00% |
+| 10 | `5pPRHniefFjk...` | 6.54M | 1.57% | 5.00% |
+| 11 | `5Cchr1XGEg7d...` | 6.27M | 1.51% | 10.00% |
+| 12 | `9eGrDohdNTAo...` | 5.52M | 1.33% | 5.00% |
+| 13 | `Fc6NNdS2j3Em...` | 4.66M | 1.12% | 5.00% |
+| 14 | `9jxgosAfHgHz...` | 4.48M | 1.08% | 100.00% |
+| 15 | `9rkJMARqK6VB...` | 4.37M | 1.05% | 8.00% |
 
 ### Largest delinquent validators
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `EPFZFVrXuveE...` | 68.50K | 483,407,999 |
 | `SyndicAgdEph...` | 30.17K | 483,407,999 |
+| `EPFZFVrXuveE...` | 25.70K | 483,407,999 |
 | `PAD9aPiKJGcb...` | 22.07K | 475,213,698 |
 | `7pR7t5axFfkg...` | 12.56K | 481,068,629 |
-| `6XJ4aKjsKQsT...` | 3.78K | 483,415,948 |
+| `DBkAJzmQRtif...` | 4.10K | 0 |
+| `6XJ4aKjsKQsT...` | 3.79K | 483,415,948 |
 | `Mwz8VgAEnPtf...` | 3.26K | 479,039,127 |
 | `7Nn8qBJey7vX...` | 1.90K | 480,383,999 |
-| `GZ4U21pYmFkC...` | 1.56K | 473,903,999 |
 | `nodeEgRVkbYL...` | 1.53K | 477,545,723 |
 | `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
 
@@ -80,18 +80,18 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $57.66 |
-| SOL 24h | -0.05% |
-| SOL 7d | 3.40% |
-| SOL 30d | -17.92% |
-| Market cap | $34.36B |
-| Spot volume 24h | $2.17B |
-| Circulating supply | 595.97M SOL |
-| Circulating share | 93.17% |
-| DeFi TVL | $3.93B |
-| TVL 24h | -2.38% |
-| TVL 7d | 0.73% |
-| Stablecoin supply | $12.51B |
+| SOL price | $60.52 |
+| SOL 24h | 5.54% |
+| SOL 7d | 8.40% |
+| SOL 30d | -13.67% |
+| Market cap | $36.10B |
+| Spot volume 24h | $2.64B |
+| Circulating supply | 596.47M SOL |
+| Circulating share | 93.24% |
+| DeFi TVL | $3.94B |
+| TVL 24h | -2.05% |
+| TVL 7d | 1.07% |
+| Stablecoin supply | $12.57B |
 | DEX volume 24h | $956.14M |
 | DEX volume 7d | $6.99B |
 | Chain fees 24h (REV proxy) | $5.64M |
@@ -104,17 +104,18 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0326, SIMD-0558, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511, SIMD-0674, SIMD-0741, SIMD-0645
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0723, SIMD-0602, SIMD-0242, SIMD-0326, SIMD-0558, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511, SIMD-0674, SIMD-0741
 
 ## Ecosystem news
 
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
+- [SIMD-0723: Remove Durable Nonces (#723)](https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328)
 - [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
 - [Amend SIMD-0326: define BLS signer indices (#727)](https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1)
 - [Correct the SIMD-0558 leader lookup reference in SIMD-0676 (#777)](https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3)
 - [Amend SIMD-0676 to omit historical vote and root slots (#768)](https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567)
 - [amend 558: support multiple leaders (#767)](https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be)
 - [SIMD-0759: Typed Transaction Signers (#759)](https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7)
-- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0)
 - [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614)
 - [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb)
@@ -122,7 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0326, SIMD-
 - [SIMD-0676: On-Chain Epoch Stakes (#676)](https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa)
 - [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb)
 - [VoteStateV5: updates to break dependency on SIMD-0674 (#740)](https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105)
-- [SIMD-0741: Remove Transaction V0 (#741)](https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b)
 
 ## Not collected
 
