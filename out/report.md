@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-21T23:04:40Z** in 16.9s across 17 HTTP calls.
+Generated **2026-12-22T06:49:26Z** in 17.0s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 70 prior runs.
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,121 |
-| Epoch progress | 24.33% |
-| Epoch time remaining (est.) | 36h 19m |
-| Absolute slot | 484,377,091 |
-| Block height | 462,378,539 |
-| TPS (all) | 2,387.03 |
-| TPS (non-vote) | 2,387.03 |
-| TPS (30-sample mean) | 2,271.43 |
-| Slot time | 214.30 ms |
+| Epoch progress | 54.15% |
+| Epoch time remaining (est.) | 22h 0m |
+| Absolute slot | 484,505,915 |
+| Block height | 462,507,282 |
+| TPS (all) | 1,560.18 |
+| TPS (non-vote) | 1,560.18 |
+| TPS (30-sample mean) | 1,451.07 |
+| Slot time | 216.60 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 572,229,588,451 |
+| Lifetime transactions | 572,276,391,360 |
 
 ## Validators
 
@@ -38,8 +38,8 @@ Nothing outside the configured thresholds or the statistical baseline.
 | Stake in top 20 | 35.84% |
 | Stake in top 50 | 56.28% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 206 |
-| Validators at 100% commission | 65 |
+| Validators at 0% commission | 205 |
+| Validators at 100% commission | 66 |
 
 ### Largest validators by active stake
 
@@ -80,21 +80,21 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $57.86 |
-| SOL 24h | -1.60% |
-| SOL 7d | 4.95% |
-| SOL 30d | -17.45% |
-| Market cap | $34.48B |
-| Spot volume 24h | $1.89B |
+| SOL price | $56.68 |
+| SOL 24h | -4.27% |
+| SOL 7d | 2.97% |
+| SOL 30d | -17.67% |
+| Market cap | $33.78B |
+| Spot volume 24h | $1.90B |
 | Circulating supply | 595.97M SOL |
 | Circulating share | 93.17% |
-| DeFi TVL | $3.95B |
-| TVL 24h | -2.77% |
-| TVL 7d | -1.36% |
-| Stablecoin supply | $12.47B |
-| DEX volume 24h | $860.48M |
-| DEX volume 7d | $7.02B |
-| Chain fees 24h (REV proxy) | $5.23M |
+| DeFi TVL | $3.96B |
+| TVL 24h | -1.60% |
+| TVL 7d | 1.47% |
+| Stablecoin supply | $12.50B |
+| DEX volume 24h | $919.17M |
+| DEX volume 7d | $6.56B |
+| Chain fees 24h (REV proxy) | $5.50M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -108,6 +108,7 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0326, SIMD-
 
 ## Ecosystem news
 
+- [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
 - [Amend SIMD-0326: define BLS signer indices (#727)](https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1)
 - [Correct the SIMD-0558 leader lookup reference in SIMD-0676 (#777)](https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3)
 - [Amend SIMD-0676 to omit historical vote and root slots (#768)](https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567)
@@ -122,7 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0326, SIMD-
 - [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb)
 - [VoteStateV5: updates to break dependency on SIMD-0674 (#740)](https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105)
 - [SIMD-0741: Remove Transaction V0 (#741)](https://github.com/solana-foundation/solana-improvement-documents/commit/7ce5ed14a177a1473cb64e897404b98fd4081c4b)
-- [SIMD-0645: SVM JIT intrinsics sol_multi3 (#645)](https://github.com/solana-foundation/solana-improvement-documents/commit/8ffed2dd3805c2e2f4809c499105bbdf93efbdcb)
 
 ## Not collected
 
