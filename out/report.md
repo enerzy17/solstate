@@ -1,12 +1,14 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-23T11:35:24Z** in 17.4s across 17 HTTP calls.
+Generated **2026-12-23T19:05:17Z** in 17.4s across 17 HTTP calls.
 
-> **Status:** 1 warning-level anomaly. Data completeness 92.9% (13/14 probes returned data). History depth: 71 prior runs.
+> **Status:** 2 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 71 prior runs.
 
 ## Anomalies
 
-- [WARNING] **dex_volume_change_24h_pct** (statistical) - dex_volume_change_24h_pct is 4.0 robust deviations from its 71-point median of -2.95, a 1844.4% move.
+- [WARNING] **dex_volume_change_24h_pct** (statistical) - dex_volume_change_24h_pct is 3.6 robust deviations from its 71-point median of -1.99, a 2686.4% move.
+- [WARNING] **tps_non_vote** (statistical) - tps_non_vote is 4.1 robust deviations from its 71-point median of 1640, a 112.7% move.
+- [INFO] **tps** (rule) - TPS 3488 is 113% above the trailing median of 1640.
 
 ## Network performance
 
@@ -14,16 +16,16 @@ Generated **2026-12-23T11:35:24Z** in 17.4s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,122 |
-| Epoch progress | 64.81% |
-| Epoch time remaining (est.) | 16h 53m |
-| Absolute slot | 484,983,980 |
-| Block height | 462,985,273 |
-| TPS (all) | 1,067.23 |
-| TPS (non-vote) | 1,067.23 |
-| TPS (30-sample mean) | 1,144.72 |
-| Slot time | 215.80 ms |
-| Block lag vs wall clock | 1s |
-| Lifetime transactions | 572,456,896,421 |
+| Epoch progress | 93.70% |
+| Epoch time remaining (est.) | 3h 1m |
+| Absolute slot | 485,108,771 |
+| Block height | 463,109,999 |
+| TPS (all) | 3,488.02 |
+| TPS (non-vote) | 3,488.02 |
+| TPS (30-sample mean) | 2,117.41 |
+| Slot time | 218.20 ms |
+| Block lag vs wall clock | 0s |
+| Lifetime transactions | 572,507,548,148 |
 
 ## Validators
 
@@ -80,21 +82,21 @@ Generated **2026-12-23T11:35:24Z** in 17.4s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.83 |
-| SOL 24h | 1.95% |
-| SOL 7d | 6.54% |
-| SOL 30d | -18.58% |
-| Market cap | $35.08B |
-| Spot volume 24h | $3.95B |
+| SOL price | $59.53 |
+| SOL 24h | 3.77% |
+| SOL 7d | 10.32% |
+| SOL 30d | -18.63% |
+| Market cap | $35.51B |
+| Spot volume 24h | $3.83B |
 | Circulating supply | 596.47M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.01B |
-| TVL 24h | 1.53% |
-| TVL 7d | 3.89% |
-| Stablecoin supply | $12.41B |
+| DeFi TVL | $4.00B |
+| TVL 24h | 1.16% |
+| TVL 7d | 3.52% |
+| Stablecoin supply | $12.45B |
 | DEX volume 24h | $1.45B |
 | DEX volume 7d | $7.35B |
-| Chain fees 24h (REV proxy) | $6.36M |
+| Chain fees 24h (REV proxy) | $6.39M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -104,10 +106,12 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0674, SIMD-0723, SIMD-0602, SIMD-0242, SIMD-0326, SIMD-0558, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0676, SIMD-0701, SIMD-0772, SIMD-0759, SIMD-0674, SIMD-0723, SIMD-0602, SIMD-0242, SIMD-0326, SIMD-0558, SIMD-0511
 
 ## Ecosystem news
 
+- [Clarify v5 commission selection in SIMD-0676 (#790)](https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31)
+- [SIMD 0772: Post Quantum Consensus Safety (#772)](https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568)
 - [SIMD-0674: Validator Location Registration (#674)](https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822)
 - [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
 - [Release v5.0.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0)
@@ -121,8 +125,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0674, SIMD-
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0)
 - [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614)
 - [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb)
-- [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2)
-- [SIMD-0676: On-Chain Epoch Stakes (#676)](https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa)
 
 ## Not collected
 
