@@ -1,12 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-23T02:31:38Z** in 15.8s across 17 HTTP calls.
+Generated **2026-12-23T11:35:24Z** in 17.4s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 70 prior runs.
+> **Status:** 1 warning-level anomaly. Data completeness 92.9% (13/14 probes returned data). History depth: 71 prior runs.
 
 ## Anomalies
 
-Nothing outside the configured thresholds or the statistical baseline.
+- [WARNING] **dex_volume_change_24h_pct** (statistical) - dex_volume_change_24h_pct is 4.0 robust deviations from its 71-point median of -2.95, a 1844.4% move.
 
 ## Network performance
 
@@ -14,32 +14,32 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,122 |
-| Epoch progress | 29.88% |
-| Epoch time remaining (est.) | 33h 39m |
-| Absolute slot | 484,833,090 |
-| Block height | 462,834,395 |
-| TPS (all) | 1,647.25 |
-| TPS (non-vote) | 1,647.25 |
-| TPS (30-sample mean) | 1,877.53 |
-| Slot time | 214.30 ms |
+| Epoch progress | 64.81% |
+| Epoch time remaining (est.) | 16h 53m |
+| Absolute slot | 484,983,980 |
+| Block height | 462,985,273 |
+| TPS (all) | 1,067.23 |
+| TPS (non-vote) | 1,067.23 |
+| TPS (30-sample mean) | 1,144.72 |
+| Slot time | 215.80 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 572,410,126,252 |
+| Lifetime transactions | 572,456,896,421 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 640 |
-| Delinquent | 50 |
-| Delinquent share of stake | 0.04% |
+| Active | 641 |
+| Delinquent | 49 |
+| Delinquent share of stake | 0.03% |
 | Total active stake | 416.28M SOL |
 | Nakamoto coefficient | 18 |
 | Stake in top 10 | 25.03% |
 | Stake in top 20 | 35.98% |
 | Stake in top 50 | 56.42% |
 | Median commission | 5.00% |
-| Validators at 0% commission | 207 |
-| Validators at 100% commission | 63 |
+| Validators at 0% commission | 203 |
+| Validators at 100% commission | 64 |
 
 ### Largest validators by active stake
 
@@ -65,7 +65,6 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Node | Stake (SOL) | Last vote |
 | --- | --- | --- |
-| `SA1LFXr4os2P...` | 64.14K | 484,832,358 |
 | `SyndicAgdEph...` | 30.17K | 483,407,999 |
 | `EPFZFVrXuveE...` | 25.70K | 483,407,999 |
 | `PAD9aPiKJGcb...` | 22.07K | 475,213,698 |
@@ -75,26 +74,27 @@ Nothing outside the configured thresholds or the statistical baseline.
 | `Mwz8VgAEnPtf...` | 3.26K | 479,039,127 |
 | `7Nn8qBJey7vX...` | 1.90K | 480,383,999 |
 | `nodeEgRVkbYL...` | 1.53K | 477,545,723 |
+| `FsEq1UFSucxy...` | 1.52K | 478,655,999 |
 
 ## Economic indicators
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.26 |
-| SOL 24h | 0.84% |
-| SOL 7d | 5.66% |
-| SOL 30d | -17.18% |
-| Market cap | $34.75B |
-| Spot volume 24h | $3.31B |
+| SOL price | $58.83 |
+| SOL 24h | 1.95% |
+| SOL 7d | 6.54% |
+| SOL 30d | -18.58% |
+| Market cap | $35.08B |
+| Spot volume 24h | $3.95B |
 | Circulating supply | 596.47M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.06B |
-| TVL 24h | 1.06% |
-| TVL 7d | 4.99% |
-| Stablecoin supply | $12.49B |
-| DEX volume 24h | $1.26B |
-| DEX volume 7d | $6.73B |
-| Chain fees 24h (REV proxy) | $6.13M |
+| DeFi TVL | $4.01B |
+| TVL 24h | 1.53% |
+| TVL 7d | 3.89% |
+| Stablecoin supply | $12.41B |
+| DEX volume 24h | $1.45B |
+| DEX volume 7d | $7.35B |
+| Chain fees 24h (REV proxy) | $6.36M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
@@ -104,13 +104,15 @@ _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 - **SIMD-0525** - Referenced in the brief as an upcoming change; tracked live from the solana-improvement-documents repository feed.
 - **Firedancer** - Independent validator client from Jump; matters for client diversity and therefore for liveness risk.
 
-SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0723, SIMD-0602, SIMD-0242, SIMD-0326, SIMD-0558, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511, SIMD-0674, SIMD-0741
+SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0674, SIMD-0723, SIMD-0602, SIMD-0242, SIMD-0326, SIMD-0558, SIMD-0676, SIMD-0759, SIMD-0701, SIMD-0511
 
 ## Ecosystem news
 
+- [SIMD-0674: Validator Location Registration (#674)](https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822)
+- [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
+- [Release v5.0.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0)
 - [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1)
 - [SIMD-0723: Remove Durable Nonces (#723)](https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328)
-- [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2)
 - [Amend SIMD-0326: define BLS signer indices (#727)](https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1)
 - [Correct the SIMD-0558 leader lookup reference in SIMD-0676 (#777)](https://github.com/solana-foundation/solana-improvement-documents/commit/570f1a5888618dffec3ff32f63a70cfb4706fbc3)
 - [Amend SIMD-0676 to omit historical vote and root slots (#768)](https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567)
@@ -121,8 +123,6 @@ SIMDs referenced in the last feed window: SIMD-0005, SIMD-0504, SIMD-0723, SIMD-
 - [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb)
 - [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2)
 - [SIMD-0676: On-Chain Epoch Stakes (#676)](https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa)
-- [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb)
-- [VoteStateV5: updates to break dependency on SIMD-0674 (#740)](https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105)
 
 ## Not collected
 
