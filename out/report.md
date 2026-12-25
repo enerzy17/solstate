@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-25T15:47:54Z** in 20.9s across 17 HTTP calls.
+Generated **2026-12-25T21:21:30Z** in 16.3s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 73 prior runs.
 
@@ -14,23 +14,23 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,124 |
-| Epoch progress | 65.85% |
-| Epoch time remaining (est.) | 16h 23m |
-| Absolute slot | 485,852,473 |
-| Block height | 463,852,742 |
-| TPS (all) | 1,957.87 |
-| TPS (non-vote) | 1,957.87 |
-| TPS (30-sample mean) | 1,852.08 |
-| Slot time | 210.50 ms |
+| Epoch progress | 87.28% |
+| Epoch time remaining (est.) | 6h 6m |
+| Absolute slot | 485,945,046 |
+| Block height | 463,945,203 |
+| TPS (all) | 2,581.82 |
+| TPS (non-vote) | 2,581.82 |
+| TPS (30-sample mean) | 1,800.93 |
+| Slot time | 217.40 ms |
 | Block lag vs wall clock | 0s |
-| Lifetime transactions | 572,774,639,703 |
+| Lifetime transactions | 572,810,859,389 |
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active | 641 |
-| Delinquent | 49 |
+| Active | 637 |
+| Delinquent | 53 |
 | Delinquent share of stake | 0.08% |
 | Total active stake | 416.61M SOL |
 | Nakamoto coefficient | 18 |
@@ -80,18 +80,18 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $60.74 |
-| SOL 24h | -0.98% |
-| SOL 7d | 9.36% |
-| SOL 30d | -9.73% |
-| Market cap | $36.24B |
-| Spot volume 24h | $2.66B |
+| SOL price | $60.90 |
+| SOL 24h | 1.32% |
+| SOL 7d | 6.36% |
+| SOL 30d | -13.67% |
+| Market cap | $36.33B |
+| Spot volume 24h | $2.08B |
 | Circulating supply | 596.58M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.11B |
-| TVL 24h | 2.34% |
-| TVL 7d | 5.28% |
-| Stablecoin supply | $12.45B |
+| DeFi TVL | $4.09B |
+| TVL 24h | 1.60% |
+| TVL 7d | 4.52% |
+| Stablecoin supply | $12.38B |
 | DEX volume 24h | $1.42B |
 | DEX volume 7d | $7.79B |
 | Chain fees 24h (REV proxy) | $5.68M |
