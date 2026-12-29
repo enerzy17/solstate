@@ -1,6 +1,6 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-28T19:11:11Z** in 19.7s across 17 HTTP calls.
+Generated **2026-12-29T03:01:45Z** in 17.3s across 17 HTTP calls.
 
 > **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 76 prior runs.
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,127 |
-| Epoch progress | 56.43% |
-| Epoch time remaining (est.) | 20h 54m |
-| Absolute slot | 487,107,782 |
-| Block height | 465,106,878 |
-| TPS (all) | 1,901.00 |
-| TPS (non-vote) | 1,901.00 |
-| TPS (30-sample mean) | 2,328.89 |
-| Slot time | 220.60 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 573,272,230,065 |
+| Epoch progress | 86.63% |
+| Epoch time remaining (est.) | 6h 25m |
+| Absolute slot | 487,238,223 |
+| Block height | 465,237,288 |
+| TPS (all) | 1,857.72 |
+| TPS (non-vote) | 1,857.72 |
+| TPS (30-sample mean) | 1,688.08 |
+| Slot time | 212.80 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 573,333,474,453 |
 
 ## Validators
 
@@ -80,21 +80,21 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.97 |
-| SOL 24h | -3.49% |
-| SOL 7d | 3.09% |
-| SOL 30d | -16.28% |
-| Market cap | $35.19B |
-| Spot volume 24h | $1.64B |
+| SOL price | $59.95 |
+| SOL 24h | 1.43% |
+| SOL 7d | 3.62% |
+| SOL 30d | -14.88% |
+| Market cap | $35.77B |
+| Spot volume 24h | $1.54B |
 | Circulating supply | 596.75M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.03B |
-| TVL 24h | -0.51% |
-| TVL 7d | 0.18% |
-| Stablecoin supply | $12.36B |
-| DEX volume 24h | $806.95M |
-| DEX volume 7d | $8.02B |
-| Chain fees 24h (REV proxy) | $5.08M |
+| DeFi TVL | $4.06B |
+| TVL 24h | 0.42% |
+| TVL 7d | 2.61% |
+| Stablecoin supply | $12.44B |
+| DEX volume 24h | $1.09B |
+| DEX volume 7d | $7.78B |
+| Chain fees 24h (REV proxy) | $5.83M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
