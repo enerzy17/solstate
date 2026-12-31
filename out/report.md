@@ -1,14 +1,12 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-31T01:06:23Z** in 18.3s across 17 HTTP calls.
+Generated **2026-12-31T09:32:40Z** in 16.4s across 17 HTTP calls.
 
-> **Status:** 2 warning-level anomalies. Data completeness 92.9% (13/14 probes returned data). History depth: 76 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 77 prior runs.
 
 ## Anomalies
 
-- [WARNING] **slot_time_ms** (statistical) - slot_time_ms is 5.6 robust deviations from its 76-point median of 215.8, a 6.1% move.
-- [WARNING] **tps_non_vote** (statistical) - tps_non_vote is 3.7 robust deviations from its 76-point median of 1778, a 109.0% move.
-- [INFO] **tps** (rule) - TPS 3716 is 109% above the trailing median of 1778.
+Nothing outside the configured thresholds or the statistical baseline.
 
 ## Network performance
 
@@ -16,16 +14,16 @@ Generated **2026-12-31T01:06:23Z** in 18.3s across 17 HTTP calls.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,129 |
-| Epoch progress | 63.97% |
-| Epoch time remaining (est.) | 17h 17m |
-| Absolute slot | 488,004,329 |
-| Block height | 466,003,029 |
-| TPS (all) | 3,716.07 |
-| TPS (non-vote) | 3,716.07 |
-| TPS (30-sample mean) | 3,306.98 |
-| Slot time | 229.00 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 573,730,798,421 |
+| Epoch progress | 96.50% |
+| Epoch time remaining (est.) | 1h 40m |
+| Absolute slot | 488,144,869 |
+| Block height | 466,143,527 |
+| TPS (all) | 2,325.45 |
+| TPS (non-vote) | 2,325.45 |
+| TPS (30-sample mean) | 2,481.68 |
+| Slot time | 218.20 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 573,807,080,502 |
 
 ## Validators
 
@@ -82,21 +80,21 @@ Generated **2026-12-31T01:06:23Z** in 18.3s across 17 HTTP calls.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $61.89 |
-| SOL 24h | 4.40% |
-| SOL 7d | 5.19% |
-| SOL 30d | -14.23% |
-| Market cap | $36.95B |
-| Spot volume 24h | $2.18B |
+| SOL price | $60.37 |
+| SOL 24h | -0.23% |
+| SOL 7d | 0.36% |
+| SOL 30d | -17.54% |
+| Market cap | $36.03B |
+| Spot volume 24h | $2.41B |
 | Circulating supply | 596.85M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.06B |
-| TVL 24h | -0.26% |
-| TVL 7d | 0.80% |
-| Stablecoin supply | $12.33B |
-| DEX volume 24h | $1.15B |
-| DEX volume 7d | $7.19B |
-| Chain fees 24h (REV proxy) | $6.14M |
+| DeFi TVL | $3.91B |
+| TVL 24h | -4.13% |
+| TVL 7d | -2.75% |
+| Stablecoin supply | $12.08B |
+| DEX volume 24h | $1.17B |
+| DEX volume 7d | $7.38B |
+| Chain fees 24h (REV proxy) | $6.19M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
