@@ -1,8 +1,8 @@
 # Solana Ecosystem State Report
 
-Generated **2027-01-01T16:46:52Z** in 18.6s across 17 HTTP calls.
+Generated **2027-01-01T23:48:55Z** in 16.2s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 79 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 80 prior runs.
 
 ## Anomalies
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,131 |
-| Epoch progress | 16.90% |
-| Epoch time remaining (est.) | 39h 53m |
-| Absolute slot | 488,664,997 |
-| Block height | 466,663,465 |
-| TPS (all) | 3,108.57 |
-| TPS (non-vote) | 3,108.57 |
-| TPS (30-sample mean) | 2,818.62 |
-| Slot time | 215.80 ms |
-| Block lag vs wall clock | 0s |
-| Lifetime transactions | 574,067,452,441 |
+| Epoch progress | 43.99% |
+| Epoch time remaining (est.) | 26h 53m |
+| Absolute slot | 488,782,016 |
+| Block height | 466,780,394 |
+| TPS (all) | 3,284.10 |
+| TPS (non-vote) | 3,284.10 |
+| TPS (30-sample mean) | 3,358.81 |
+| Slot time | 217.40 ms |
+| Block lag vs wall clock | 1s |
+| Lifetime transactions | 574,146,464,795 |
 
 ## Validators
 
@@ -80,21 +80,21 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $60.62 |
-| SOL 24h | 2.32% |
-| SOL 7d | -0.54% |
-| SOL 30d | -16.01% |
-| Market cap | $36.19B |
-| Spot volume 24h | $1.54B |
+| SOL price | $58.52 |
+| SOL 24h | -1.82% |
+| SOL 7d | -4.58% |
+| SOL 30d | -17.87% |
+| Market cap | $34.94B |
+| Spot volume 24h | $1.61B |
 | Circulating supply | 597.00M SOL |
 | Circulating share | 93.24% |
-| DeFi TVL | $4.10B |
-| TVL 24h | 4.71% |
-| TVL 7d | 0.07% |
-| Stablecoin supply | $12.40B |
+| DeFi TVL | $4.06B |
+| TVL 24h | 3.84% |
+| TVL 7d | -0.75% |
+| Stablecoin supply | $12.37B |
 | DEX volume 24h | $1.38B |
 | DEX volume 7d | $7.94B |
-| Chain fees 24h (REV proxy) | $6.48M |
+| Chain fees 24h (REV proxy) | $6.58M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
