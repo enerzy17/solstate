@@ -1,8 +1,8 @@
 # Solana Ecosystem State Report
 
-Generated **2026-12-31T23:41:49Z** in 18.5s across 17 HTTP calls.
+Generated **2027-01-01T07:08:06Z** in 16.6s across 17 HTTP calls.
 
-> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 78 prior runs.
+> **Status:** No anomalies above threshold. Data completeness 92.9% (13/14 probes returned data). History depth: 79 prior runs.
 
 ## Anomalies
 
@@ -14,16 +14,16 @@ Nothing outside the configured thresholds or the statistical baseline.
 | --- | --- |
 | Health | ok |
 | Epoch | 1,130 |
-| Epoch progress | 51.00% |
-| Epoch time remaining (est.) | 23h 31m |
-| Absolute slot | 488,380,315 |
-| Block height | 466,378,887 |
-| TPS (all) | 2,022.32 |
-| TPS (non-vote) | 2,022.32 |
-| TPS (30-sample mean) | 2,087.47 |
-| Slot time | 220.60 ms |
+| Epoch progress | 79.68% |
+| Epoch time remaining (est.) | 9h 45m |
+| Absolute slot | 488,504,228 |
+| Block height | 466,502,732 |
+| TPS (all) | 2,074.25 |
+| TPS (non-vote) | 2,074.25 |
+| TPS (30-sample mean) | 1,864.49 |
+| Slot time | 212.80 ms |
 | Block lag vs wall clock | 1s |
-| Lifetime transactions | 573,938,423,641 |
+| Lifetime transactions | 573,995,189,943 |
 
 ## Validators
 
@@ -80,21 +80,21 @@ Nothing outside the configured thresholds or the statistical baseline.
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $59.60 |
-| SOL 24h | -0.86% |
-| SOL 7d | -2.16% |
-| SOL 30d | -17.70% |
-| Market cap | $35.58B |
-| Spot volume 24h | $3.08B |
-| Circulating supply | 596.91M SOL |
-| Circulating share | 93.23% |
-| DeFi TVL | $4.09B |
-| TVL 24h | 0.39% |
-| TVL 7d | 1.84% |
-| Stablecoin supply | $12.41B |
-| DEX volume 24h | $1.25B |
-| DEX volume 7d | $7.97B |
-| Chain fees 24h (REV proxy) | $6.18M |
+| SOL price | $60.12 |
+| SOL 24h | -1.38% |
+| SOL 7d | -2.52% |
+| SOL 30d | -16.94% |
+| Market cap | $35.89B |
+| Spot volume 24h | $2.50B |
+| Circulating supply | 596.95M SOL |
+| Circulating share | 93.24% |
+| DeFi TVL | $4.07B |
+| TVL 24h | 4.04% |
+| TVL 7d | -0.57% |
+| Stablecoin supply | $12.39B |
+| DEX volume 24h | $1.33B |
+| DEX volume 7d | $7.29B |
+| Chain fees 24h (REV proxy) | $6.21M |
 
 _REV basis: DeFiLlama chain fees (24h). Proxy, not an official REV series._
 
